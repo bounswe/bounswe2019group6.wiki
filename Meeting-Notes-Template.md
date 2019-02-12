@@ -5,16 +5,16 @@
 
 ### Participants
 ----------------
-* Barış Ege Sevgili
-* Sadullah Gültekin
 * Baran Deniz Korkmaz
-* Eray Sezgin
+* Barış Ege Sevgili
 * Burak Yüksel
-* Burak İkan Yildiz
+* Burak İkan Yıldız
 * Fatih Mustafa Kurt
 * Furkan Nane
 * Enes Tuğran Özcan
+* Eray Sezgin
 * Irmak Güzey
+* Sadullah Gültekin
 
 
 ### Objectives
