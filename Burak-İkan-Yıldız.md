@@ -14,9 +14,6 @@ Undergraduate computer engineering student at Boğaziçi University and student 
 []()
 ### Contact Info
 ***
-<ul>
-<li>Email: <a href="mailto:burakikanyildiz@gmail.com" target="_top">burakikanyildiz@gmail.com</a></li>
-<li>Github: [Burak İkan Yıldız](https://www.github.com/burakikanyildiz).</li>
-</ul>
-
+* Email: <a href="mailto:burakikanyildiz@gmail.com" target="_top">burakikanyildiz@gmail.com</a></li>
+* Github: [Burak İkan Yıldız](www.github.com/burakikanyildiz)
 
