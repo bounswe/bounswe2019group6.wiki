@@ -1,6 +1,7 @@
 ## Meeting Notes #1
 
 **Date:** 12.02.2019
+
 **Place:** Computer Engineering Building, Lounge
 
 ### Participants
