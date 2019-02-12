@@ -5,7 +5,7 @@
 **Place:** Computer Engineering Building, Lounge
 
 ### Participants
-----------------
+
 * Barış Ege Sevgili
 * Sadullah Gültekin
 * Baran Deniz Korkmaz
@@ -19,7 +19,7 @@
 
 
 ### Objectives
-----------------
+
 1. Orientation of the project group, getting to know team members
 2. Setting the date and meeting place
 3. Deciding on the communication channel
@@ -28,7 +28,7 @@
 6. Giving assignments to everybody to write their personal documents in the Wiki page.
 
 ### Outcomes / Assignments
----------------
+
 1. Sadullah Gültekin will create issues according to the assignments below.
 2. Communication channel is chosen as Slack. Eray Sezgin will create a Slack channel and invite the team members.
 3. Irmak Güzey will modify the meeting notes and create an example template and a sidebar in the wiki page for future meeting notes.
