@@ -21,11 +21,11 @@
 ### Objectives
 
 1. Orientation of the project group, getting to know team members
-2. Setting the date and meeting place
+2. Setting the weekly date and meeting place
 3. Deciding on the communication channel
 4. Planning the creation process of the README.md document and Wiki page.
 5. Deciding the colors of our project tags.
-6. Giving assignments to everybody to write their personal documents in the Wiki page.
+6. Giving assignments to each member to write their personal documents in the Wiki page.
 
 ### Outcomes / Assignments
 
@@ -38,3 +38,4 @@
 7. Each member will find a number of repositories which they like and describe what they liked under the Wiki Page.
 8. Each member will prepare their personal bio.
 9. Each member will open their personal page under the wiki of the repo.
+10. As a weekly meeting date and place, Monday 18:00 and CMPE lounge is chosen 
