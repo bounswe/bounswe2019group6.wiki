@@ -28,7 +28,7 @@
 ### Outcomes / Assignments
 ---------------
 * Sadullah Gültekin will create issues according to the assignments below.
-* Communication channel is chosen as Slack. Eray Sezer will create a Slack channel and invite the team members.
+* Communication channel is chosen as Slack. Eray Sezgin will create a Slack channel and invite the team members.
 * Irmak Güzey will modify the meeting notes and create an example template for future meeting notes.
 * Barış Ege Sevgili, Furkan Nane and Enes Özcan will create README.md file.
 * Baran Deniz Korkmaz, Burak Yüksel and Burak İkan Yıldız will open the wiki page and make the proper modification.
