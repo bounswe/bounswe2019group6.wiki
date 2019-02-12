@@ -17,4 +17,4 @@
 
 ### Templates
 ***
-* [Meeting Notes Templates](--link to be given---)
+* [Meeting Notes Templates](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-Template)
