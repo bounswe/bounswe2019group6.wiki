@@ -4,11 +4,11 @@ Undergraduate computer engineering student at Boğaziçi University and student 
 []()
 ### Programming Languages
 ***
-<ul>
-<li>Python</li>
-<li>C/C++</li>
-<li>Java</li>
-</ul>
+
+* Python
+* C/C++
+* Java
+
 <br>
 
 []()
