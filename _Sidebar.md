@@ -4,7 +4,7 @@
 * Barış Ege Sevgili
 * Burak İkan Yıldız
 * Burak Yüksel
-* Enes Özcan
+* Enes Tuğran Özcan
 * Eray Sezgin
 * Fatih Mustafa Kurt
 * Furkan Nane
