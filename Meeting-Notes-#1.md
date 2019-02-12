@@ -38,4 +38,4 @@
 7. Each member will find a number of repositories which they like and describe what they liked under the Wiki Page.
 8. Each member will prepare their personal bio.
 9. Each member will open their personal page under the wiki of the repo.
-10. As a weekly meeting date and place, Monday 18:00 and CMPE lounge is chosen 
+10. As weekly meeting date and place, Monday 18:00 and CMPE lounge is chosen 
