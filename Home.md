@@ -1,1 +1,23 @@
 # Welcome to the bounswe2019group6 wiki!
+
+## About
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We are a group of BOUN Cmpe students, who are currently taking CMPE352 course. This page is the wiki index page of our group which includes links to team members, meeting notes and useful resources. We meet weekly on Mondays at 5:30PM and according to meetings, this page is going to be updated.
+
+## Team Members
+   * Baran Deniz Korkmaz
+   * Barış Ege Sevgili
+   * Burak Yüksel
+   * [Burak İkan Yıldız](https://github.com/bounswe/bounswe2019group6/wiki/Burak-%C4%B0kan-Y%C4%B1ld%C4%B1z)
+   * Fatih Mustafa Kurt
+   * [Furkan Nane](https://github.com/bounswe/bounswe2019group6/wiki/Furkan-Nane)
+   * [Enes Tuğran Özcan](https://github.com/bounswe/bounswe2019group6/wiki/Enes-Ozcan)
+   * [Eray Sezgin](https://github.com/bounswe/bounswe2019group6/wiki/Eray-Sezgin)
+   * [Irmak Güzey](https://github.com/bounswe/bounswe2019group6/wiki/Irmak-G%C3%BCzey)
+   * [Sadullah Gültekin](https://github.com/bounswe/bounswe2019group6/wiki/Sadullah-G%C3%BCltekin)
+
+## Meeting Notes
+* [Meeting Notes #1](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%231) - 12/02/2019 
+
+## Resources
+* [Git Handbook](https://try.github.io/)
+* [Git Tutorial Video](https://www.youtube.com/watch?v=1ffBJ4sVUb4&feature=youtu.be)
