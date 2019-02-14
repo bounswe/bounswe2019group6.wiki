@@ -1,5 +1,3 @@
-# Burak Yuksel
-
 Hello, I'm a computer engineering student at Bogazici University. 
 
 ## Contact
