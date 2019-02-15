@@ -29,13 +29,13 @@
 
 ### Outcomes / Assignments
 
-1. Sadullah Gültekin will create issues according to the assignments below.
-2. Communication channel is chosen as Slack. Eray Sezgin will create a Slack channel and invite the team members.
-3. Irmak Güzey will modify the meeting notes and create an example template and a sidebar in the wiki page for future meeting notes.
-4. Barış Ege Sevgili, Furkan Nane and Enes Özcan will create README.md file.
-5. Baran Deniz Korkmaz, Burak Yüksel and Burak İkan Yıldız will open the wiki page and make the proper modification.
-6. Mustafa Kurt will set the labels, priorities and colors of the tags.
-7. Each member will find a number of repositories which they like and describe what they liked under the Wiki Page.
-8. Each member will prepare their personal bio.
-9. Each member will open their personal page under the wiki of the repo.
-10. As weekly meeting date and place, Monday 18:00 and CMPE lounge is chosen 
+1. Sadullah Gültekin will create issues according to the assignments below until 17/02/2019.
+2. Communication channel is chosen as Slack. Eray Sezgin will create a Slack channel and invite the team members until 17/02/2019.
+3. Irmak Güzey will modify the meeting notes and create an example template and a sidebar in the wiki page for future meeting notes until 17/02/2019.
+4. Barış Ege Sevgili, Furkan Nane and Enes Özcan will create README.md file until 17/02/2019.
+5. Baran Deniz Korkmaz, Burak Yüksel and Burak İkan Yıldız will open the wiki page and make the proper modification until 17/02/2019.
+6. Mustafa Kurt will set the labels, priorities and colors of the tags until 17/02/2019.
+7. Each member will find a number of repositories which they like and describe what they liked under the Wiki Page until 17/02/2019.
+8. Each member will prepare their personal bio until 17/02/2019.
+9. Each member will open their personal page under the wiki of the repo until 17/02/2019.
+10. As weekly meeting date and place, Monday 18:00 and CMPE lounge is chosen. 
