@@ -15,6 +15,9 @@
 
 1. [Meeting Notes #1](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%231)
 
-### 📄 Templates
+### 📈  Templates
 
 * [Meeting Notes Templates](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-Template)
+
+### 📄 Research Documents
+* [Repository Research](https://github.com/bounswe/bounswe2019group6/wiki/Repositories)
