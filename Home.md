@@ -19,5 +19,6 @@
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%231) - 12/02/2019 
 
 ## Resources
+* [Favourite Repositories](https://github.com/bounswe/bounswe2019group6/wiki/Repositories)
 * [Git Handbook](https://try.github.io/)
 * [Git Tutorial Video](https://www.youtube.com/watch?v=1ffBJ4sVUb4&feature=youtu.be)
