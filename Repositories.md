@@ -23,7 +23,8 @@
   * Their codes well-written and well-commented which make it easy to understand.
 * Cons
   * They have no wiki page.
-  * Number of labels are less and don't correspond the different issues precisely. They are classified just according to their priority.   
+  * Number of labels are less and don't correspond the different issues precisely. They are classified just according to their priority.
+   
 -_Burak İkan Yıldız_
 
 ***
