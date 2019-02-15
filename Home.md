@@ -5,7 +5,7 @@
 
 ## Team Members
    * Baran Deniz Korkmaz
-   * Barış Ege Sevgili
+   * [Barış Ege Sevgili](https://github.com/bounswe/bounswe2019group6/wiki/Barış-Ege-Sevgili)
    * [Burak Yüksel](https://github.com/bounswe/bounswe2019group6/wiki/Burak-Y%C3%BCksel)
    * [Burak İkan Yıldız](https://github.com/bounswe/bounswe2019group6/wiki/Burak-%C4%B0kan-Y%C4%B1ld%C4%B1z)
    * [Fatih Mustafa Kurt](https://github.com/bounswe/bounswe2019group6/wiki/Fatih-Mustafa-Kurt)
