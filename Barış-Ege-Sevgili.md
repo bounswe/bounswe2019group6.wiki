@@ -1,5 +1,4 @@
-Undergraduate Computer Engineering student at Boğaziçi University 
--Student assistant in CmpE300 Analysis of Algorithms Course
+Undergraduate Computer Engineering student at Boğaziçi University   &   Student assistant of CmpE300 Analysis of Algorithms Course
 <br><br>
 
 []()
@@ -17,4 +16,5 @@ Undergraduate Computer Engineering student at Boğaziçi University
 ***
 * Email: <a href="mailto:barisegesevgili@gmail.com" target="_top">barisegesevgili@gmail.com</a></li>
 * Github: [Barış Ege Sevgili](https://www.github.com/barisegesevgili)
+* LinkedIn: https://www.linkedin.com/in/barisegesevgili/
 
