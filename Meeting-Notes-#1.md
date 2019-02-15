@@ -14,7 +14,7 @@
 * Burak İkan Yildiz
 * Fatih Mustafa Kurt
 * Furkan Nane
-* Enes Tuğran Özcan
+* Enes Turan Özcan
 * Irmak Güzey
 
 
