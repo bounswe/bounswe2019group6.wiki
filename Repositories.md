@@ -56,7 +56,7 @@
 -_Irmak Güzey_
 
 ***
-   * ### [Repo name](https://github.com/repolink) 
-   Your comment goes here  
+   * ### [git-history](https://github.com/pomber/git-history) 
+   It's a very powerful and useful tool for someone who wants to understand how does a file has changed by time. Also, it is extremely easy to use. One only needs to make a tiny bit modification on the file link and the magic happens. System also has a quite good design and user interface.
 -_Sadullah Gültekin_
 
