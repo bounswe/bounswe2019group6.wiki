@@ -28,7 +28,7 @@
 -_Burak İkan Yıldız_
 
 ***
-   * ### [https://github.com/v8/v8](https://github.com/repolink) 
+   * ### [V8 JavaScript Engine](https://github.com/v8/v8) 
 
    V8 is a very powerful JavaScript engine today used. It is skeleton of the most of the applications.   
 
