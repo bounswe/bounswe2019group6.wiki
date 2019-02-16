@@ -4,7 +4,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We are a group of BOUN Cmpe students, who are currently taking CMPE352 course. This page is the wiki index page of our group which includes links to team members, meeting notes and useful resources. We meet weekly on Mondays at 5:30PM and according to meetings, this page is going to be updated.
 
 ## Team Members
-   * Baran Deniz Korkmaz
+   * [Baran Deniz Korkmaz](https://github.com/bounswe/bounswe2019group6/wiki/Baran-Deniz-Korkmaz)
    * [Barış Ege Sevgili](https://github.com/bounswe/bounswe2019group6/wiki/Barış-Ege-Sevgili)
    * [Burak Yüksel](https://github.com/bounswe/bounswe2019group6/wiki/Burak-Y%C3%BCksel)
    * [Burak İkan Yıldız](https://github.com/bounswe/bounswe2019group6/wiki/Burak-%C4%B0kan-Y%C4%B1ld%C4%B1z)
