@@ -28,8 +28,10 @@
 -_Burak İkan Yıldız_
 
 ***
-   * ### [Repo name](https://github.com/repolink) 
-   Your comment goes here  
+   * ### [https://github.com/v8/v8](https://github.com/repolink) 
+
+   V8 is a very powerful JavaScript engine today used. It is skeleton of the most of the applications.   
+
 -_Fatih Mustafa Kurt_
 
 ***
