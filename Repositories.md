@@ -1,7 +1,7 @@
 ### Here we listed some GitHub repositories we'd like to share:       
 
    * ### [TensorFlow](https://github.com/tensorflow/tensorflow.git) 
-   Your comment goes here  
+   TensorFlow supplies an open source software library to functionalize machine learning for everyone. It originally developed by researchers and engineers from the Google Brain team within Google's AI organization. It comes with strong support for machine learning and deep learning and the flexible numerical computation core is used across many other scientific domains. TensorFlow uses data flow graphs to build models. It allows developers to create large-scale neural networks with many layers.
 -_Baran Deniz Korkmaz_
 
 ***
