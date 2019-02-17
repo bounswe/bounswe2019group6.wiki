@@ -30,7 +30,7 @@
 ***
    * ### [V8 JavaScript Engine](https://github.com/v8/v8) 
 
-   V8 is a very powerful JavaScript engine today used. It is skeleton of the most of the applications.   
+   V8 is a very powerful JavaScript engine today used. It is skeleton of the most of the applications. It can execute javascript codes very fast and memory efficiently. Most appealing part of it is architecture support. It can compile to 6 different ISA.
 
 -_Fatih Mustafa Kurt_
 
