@@ -40,9 +40,12 @@
 -_Furkan Nane_
 
 ***
-
    * ### [Hello World](https://github.com/leachim6/hello-world) 
-   This repo contains code files printing "Hello World" written in over 500 programming languages. It's the leading one with over 3.000 stars and over 280 contributors among other similar repos.  
+   This repo contains code files printing "Hello World" written in over 500 programming languages. It's the leading one with over 3.000 stars and over 280 contributors among other similar repos.    
+
+   * ### [Lottie](https://github.com/airbnb/lottie) 
+   Lottie is a library for iOS, Android and React Native platforms that enables parsing and rendering Adobe After Effect animations. It's released by Airbnb and it rescues an application programmer from dealing with importing animations to his apps. With Lottie, all a programmer has to do about animations is requesting a JSON form of animation from a designer and put this data into the code and that's all.     
+   
 -_Enes Turan Özcan_
 
 ***
