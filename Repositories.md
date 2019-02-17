@@ -48,7 +48,7 @@
 
 ***
    * ### [How To Secure A Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) 
-   This repo is all about security and protection of a given Linux system and one of the benefits and aims of this repo is to give and idea about protection of a system in general. One of the great points of this repo is that it is designed not only for experienced engineers but also for beginners too. 
+   This repo is all about security and protection of a given Linux system and one of the benefits and aims of this repo is to give an idea about protection of a system in general. One of the great points of this repo is that it is designed not only for experienced engineers but also for beginners. 
 
 -_Furkan Nane_
 
