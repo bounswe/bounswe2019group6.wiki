@@ -5,8 +5,17 @@
 -_Baran Deniz Korkmaz_
 
 ***
-   * ### [Repo name](https://github.com/repolink) 
-   Your comment goes here  
+   * ### [Flutter](https://github.com/flutter/flutter) 
+   Flutter is a mobile app Software Development Kit of Google, for easily creating interfaces on mobile platforms (IOS&Android) in a short amount of time. The application is free and open source. 
+* Pearls:
+  * The repository has a comprehensive labeling system
+  * Milestones are stated neatly, so easy to follow the whole progress and the activities
+  * One of the "must" repositories for mobile developer since it is exteremely useful in developing IOS and Android apps, and easy to use
+  * README.md file is so tidy and clearly explains the project and how to use it (well-visualized)
+  * Wiki page is also created in a simple manner, it contains no unnecessary information
+* Pitfalls:
+  * The codes in the project are written clearly but the fact that there is no comment is not okay for me
+ 
 -_Barış Ege Sevgili_
 
 ***
@@ -30,7 +39,7 @@
 ***
    * ### [V8 JavaScript Engine](https://github.com/v8/v8) 
 
-   V8 is a very powerful JavaScript engine today used. It is skeleton of the most of the applications. It can execute javascript codes very fast and memory efficiently. Most appealing part of it is architecture support. It can compile to 6 different ISA.
+   V8 is a very powerful JavaScript engine today used. It is skeleton of the most of the applications.   
 
 -_Fatih Mustafa Kurt_
 
