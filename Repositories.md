@@ -47,7 +47,7 @@
 -_Fatih Mustafa Kurt_
 
 ***
-   * ### [Repo name](https://github.com/repolink) 
+   * ### [How To Secure A Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) 
    Your comment goes here  
 -_Furkan Nane_
 
