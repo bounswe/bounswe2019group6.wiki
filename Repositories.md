@@ -22,7 +22,7 @@
    * ### [Swift Algorithm Club](https://github.com/raywenderlich/swift-algorithm-club)
   _Algorithms and data structures in Swift, with explanations!_
   
-  It is well-designed and organized. Although it has no wiki-page (directs to main page when clicked), its readme file is quite comprehensive, and it includes everything about project. The implementations are also clear and commented sufficiently. 
+  It is well-designed and organized. Although it has no wiki-page (directs to main page when clicked), its readme file is quite comprehensive, and it includes everything about project. The implementations are also clear and commented sufficiently. In addition to comments, every algorithm has detailed explanation in its folder.
 
 -_Burak Yüksel_
 
