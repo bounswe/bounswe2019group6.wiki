@@ -51,16 +51,16 @@
 -_Eray Sezgin_
 
 ***
-   * ### [Netflix / atlas](https://github.com/Netflix/atlas) 
+   * ### [Netflix / atlas](https://github.com/Netflix/atlas)
+
+   _Atlas was developed by Netflix to manage dimensional time series data for near real-time operational insight. Atlas features in-memory data storage, allowing it to gather and report very large numbers of metrics, very quickly._
+ 
    Documentation and wiki page of this repository is really clear and pleasing in my opinion. The wiki page is supported with lots of explanations about this backend in a very brief manner. All of the issues are tagged and most of the problems are thoroughly explained even with some graphs if needed by the contributors.  
 
 -_Irmak Güzey_
 
 ***
    * ### [git-history](https://github.com/pomber/git-history) 
-
-   _Atlas was developed by Netflix to manage dimensional time series data for near real-time operational insight. Atlas features in-memory data storage, allowing it to gather and report very large numbers of metrics, very quickly._
-
    It's a very powerful and useful tool for someone who wants to understand how does a file has changed by time. Also, it is extremely easy to use. One only needs to make a tiny bit modification on the file link and the magic happens. System also has a quite good design and user interface.
 
 -_Sadullah Gültekin_
