@@ -51,8 +51,8 @@
 -_Eray Sezgin_
 
 ***
-   * ### [Repo name](https://github.com/repolink) 
-   Your comment goes here  
+   * ### [Netflix / atlas](https://github.com/Netflix/atlas) 
+   Documentation and wiki page of this repository is really clear and pleasing in my opinion. The wiki page is supported with lots of explanations about this backend in a very brief manner. All of the issues are tagged and most of the problems are thoroughly explained even with some graphs if needed by the contributors.  
 -_Irmak Güzey_
 
 ***
