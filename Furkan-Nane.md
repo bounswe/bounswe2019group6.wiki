@@ -1,1 +1,1 @@
-hello
+I am currently a CMPE student in BOĞAZİÇİ university
