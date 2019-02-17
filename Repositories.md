@@ -23,6 +23,7 @@
   _Algorithms and data structures in Swift, with explanations!_
   
   It is well-designed and organized. Although it has no wiki-page (directs to main page when clicked), its readme file is quite comprehensive, and it includes everything about project. The implementations are also clear and commented sufficiently. 
+
 -_Burak Yüksel_
 
 ***
