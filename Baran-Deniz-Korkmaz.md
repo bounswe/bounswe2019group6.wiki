@@ -12,6 +12,12 @@ Junior Computer Engineering Student at Bogazici University
 * SQL
 * SAS
 
+### Languages
+***
+* Turkish
+* English (Level:Advanced)
+* French (Level:Pre-Intermediate)
+
 ### Interests
 ***
 * Machine Learning
