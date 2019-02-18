@@ -1,0 +1,41 @@
+## Meeting Notes #<insert_number>
+
+**Date:** 20.02.2019
+
+**Place:** Computer Engineering, Lounge
+
+### Participants
+----------------
+
+- [x] [Baran Deniz Korkmaz](https://github.com/bounswe/bounswe2019group6/wiki/Baran-Deniz-Korkmaz)
+- [x] [Barış Ege Sevgili](https://github.com/bounswe/bounswe2019group6/wiki/Barış-Ege-Sevgili)
+- [x] [Burak Yüksel](https://github.com/bounswe/bounswe2019group6/wiki/Burak-Y%C3%BCksel)
+- [x] [Burak İkan Yıldız](https://github.com/bounswe/bounswe2019group6/wiki/Burak-%C4%B0kan-Y%C4%B1ld%C4%B1z)
+- [x] [Fatih Mustafa Kurt](https://github.com/bounswe/bounswe2019group6/wiki/Fatih-Mustafa-Kurt)
+- [x] [Furkan Nane](https://github.com/bounswe/bounswe2019group6/wiki/Furkan-Nane)
+- [x] [Enes Turan Özcan](https://github.com/bounswe/bounswe2019group6/wiki/Enes-Ozcan)
+- [ ] [Eray Sezgin](https://github.com/bounswe/bounswe2019group6/wiki/Eray-Sezgin)
+- [x] [Irmak Güzey](https://github.com/bounswe/bounswe2019group6/wiki/Irmak-G%C3%BCzey)
+- [x] [Sadullah Gültekin](https://github.com/bounswe/bounswe2019group6/wiki/Sadullah-G%C3%BCltekin)
+
+### Agenda
+----------------
+1. We will talk about last week's false meeting note format.
+2. 
+3.
+4.
+5.
+
+### Discussions
+---------------
+1. We talked about last week's false meeting note format. We decided that there should be another section for actions which is different from discussions. 
+2.
+3.
+4.
+5.
+
+### Actions
+-------
+1. 
+2.
+3.
