@@ -21,7 +21,7 @@
 ### Agenda
 ----------------
 1. We will talk about last week's false meeting note format.
-2. 
+2. We will talk about the format of creating an agenda in each week. 
 3.
 4.
 5.
@@ -29,7 +29,7 @@
 ### Discussions
 ---------------
 1. We talked about last week's false meeting note format. We decided that there should be another section for actions which is different from discussions. 
-2.
+2. We talked about how to create an agenda each week with everybody's opinions and notes. We chose to create a channel in Slack. 
 3.
 4.
 5.
