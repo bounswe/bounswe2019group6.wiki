@@ -17,6 +17,7 @@
 
 ## Meeting Notes
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%231) - 12/02/2019 
+* [Meeting Notes #2](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%232) - 20/02/2019
 
 ## Resources
 * [Repository Research](https://github.com/bounswe/bounswe2019group6/wiki/Repositories)
