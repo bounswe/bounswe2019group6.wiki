@@ -4,4 +4,4 @@ Hello there, welcome to my Wiki page! I'm Sadullah Gultekin, Computer Engineerin
 ## CONTACT
 * [LinkedIn](https://www.linkedin.com/in/sadullah-g%C3%BCltekin-424981b2/)
 * [GitHub](https://github.com/sadullahgultekin)
-* [Email](mailto:email@example.com)
+* [Email](mailto:sadullahgultekin@gmail.com)
