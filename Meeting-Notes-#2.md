@@ -1,6 +1,6 @@
 ## Meeting Notes #2
 
-**Date:** 20.02.2019
+**Date:** 18.02.2019 & 20.02.2019
 
 **Place:** Computer Engineering, Lounge
 
@@ -22,15 +22,15 @@
 ----------------
 1. We will talk about last week's false meeting note format.
 2. We will talk about the format of creating an agenda in each week. 
-3.
-4.
+3. We will talk about changing our weekly meeting day.
+4. We will talk about changing the place of our weekly meeting place.
 5.
 
 ### Discussions
 ---------------
 1. We talked about last week's false meeting note format. We decided that there should be another section for actions which is different from discussions. 
 2. We talked about how to create an agenda each week with everybody's opinions and notes. We chose to create a channel in Slack. 
-3.
+3. We decided to meet in Wednesday afternoons at 6 pm every week. And in order to increase the productivity we decided to meet again Wednesday afternoon this week 20.02.2019 as well.
 4.
 5.
 
