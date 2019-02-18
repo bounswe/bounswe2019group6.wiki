@@ -26,10 +26,16 @@
 4.
 5.
 
-### Outcomes / Assignments
+### Discussions
 ---------------
-1. **Deadline: ** <insert_deadline>
-2. **Deadline: ** <insert_deadline>
-3. **Deadline: ** <insert_deadline>
-4. **Deadline: ** <insert_deadline>
-5. **Deadline: ** <insert_deadline>
+1. 
+2.
+3.
+4.
+5.
+
+### Actions
+-------
+1.
+2.
+3.
