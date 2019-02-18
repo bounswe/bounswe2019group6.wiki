@@ -18,7 +18,7 @@
 - [ ] [Irmak Güzey](https://github.com/bounswe/bounswe2019group6/wiki/Irmak-G%C3%BCzey)
 - [ ] [Sadullah Gültekin](https://github.com/bounswe/bounswe2019group6/wiki/Sadullah-G%C3%BCltekin)
 
-### Objectives
+### Agenda
 ----------------
 1.
 2.
