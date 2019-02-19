@@ -17,8 +17,8 @@
 - [x] [Irmak Güzey](https://github.com/bounswe/bounswe2019group6/wiki/Irmak-G%C3%BCzey)
 - [x] [Sadullah Gültekin](https://github.com/bounswe/bounswe2019group6/wiki/Sadullah-G%C3%BCltekin)
 
-
-### Objectives
+### Agenda
+----------------
 
 1. Orientation of the project group, getting to know team members
 2. Setting the weekly date and meeting place
@@ -27,15 +27,23 @@
 5. Deciding the colors of our project tags.
 6. Giving assignments to each member to write their personal documents in the Wiki page.
 
-### Outcomes / Assignments
+### Discussions
+---------------
+1. Communication channel is chosen as Slack because of its professional nature and integration with GitHub.
+2. We talked about selecting one of our member to modify the meeting notes for future meetings
+3. We talked about creating a README.md file and wiki page
+4. We discussed about labels that we can use
+5. We talked about what and how should we do the Repository Research
+6. As weekly meeting date and place, Monday 18:00 and CMPE lounge is chosen. 
 
+### Actions
+-------
 1. Sadullah Gültekin will create issues according to the assignments below until 17/02/2019.
-2. Communication channel is chosen as Slack. Eray Sezgin will create a Slack channel and invite the team members until 17/02/2019.
+2. Eray Sezgin will create a Slack channel and invite the team members until 17/02/2019.
 3. Irmak Güzey will modify the meeting notes and create an example template and a sidebar in the wiki page for future meeting notes until 17/02/2019.
-4. Barış Ege Sevgili, Furkan Nane and Enes Özcan will create README.md file until 17/02/2019.
+4. Barış Ege Sevgili, Furkan Nane and Enes Özcan will create README.md file until 17/02/2019. 
 5. Baran Deniz Korkmaz, Burak Yüksel and Burak İkan Yıldız will open the wiki page and make the proper modification until 17/02/2019.
 6. Mustafa Kurt will set the labels, priorities and colors of the tags until 17/02/2019.
 7. Each member will find a number of repositories which they like and describe what they liked under the Wiki Page until 17/02/2019.
 8. Each member will prepare their personal bio until 17/02/2019.
 9. Each member will open their personal page under the wiki of the repo until 17/02/2019.
-10. As weekly meeting date and place, Monday 18:00 and CMPE lounge is chosen. 
