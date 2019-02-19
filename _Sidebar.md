@@ -22,3 +22,5 @@
 
 ### 📄 Research Documents
 * [Repository Research](https://github.com/bounswe/bounswe2019group6/wiki/Repositories)
+
+* [Communication Plan](https://github.com/bounswe/bounswe2019group6/wiki/Communication-Plan)
