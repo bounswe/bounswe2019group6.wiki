@@ -26,6 +26,7 @@
 4. We will talk about changing the place of our weekly meeting place.
 5. We will talk and analyze the project. Decide who will write which part of the requirement documentation.
 6. We will discuss about the questions we have about the project and questions to ask to customers (meaning teaching assistants).
+7. We will briefly go over the project and write a basic requirements documentation.
 
 ### Discussions
 ---------------
@@ -33,9 +34,13 @@
 2. We talked about how to create an agenda each week with everybody's opinions and notes. We chose to create a channel in Slack. 
 3. We decided to meet in Wednesday afternoons at 6 pm every week. And in order to increase the productivity we decided to meet again Wednesday afternoon this week 20.02.2019 as well.
 4. We went through the project and set the basic requirements.
-5. We created a [Requirement Analysis](TODO) document and wrote requirements and questions to ask to customers briefly.
-
+5. We created a [Requirement Analysis](https://github.com/bounswe/bounswe2019group6/wiki/Requirements-Analysis) document and wrote requirements and questions to ask to customers briefly.
+6. We decided that more detailed requirement document should be prepared both recording to the answers of the questions which are asked to customers and the outcomes of the problem solution session which will be held on 22.02.2019 Friday.
 
 ### Actions
 -------
 1. Everyone will read the assignment thoroughly and try to understand the general picture of the project until 20.02.2019
+2. Enes Özcan will add table to meeting note template/actions section. **Deadline:** 25.02.2019 - 23.59
+3. Baran Deniz Korkmaz will add the actions table into Meeting Notes of Week1&2 **Deadline:** 25.02.2019 - 23.59
+3. Burak İkan Yıldız will create and edit Project Requirement Analysis Page. **Deadline:** 25.02.2019 - 23.59
+4. Mustafa Kurt will create Glossary Page Template. **Deadline:** 04.03.2019 - 23.59
