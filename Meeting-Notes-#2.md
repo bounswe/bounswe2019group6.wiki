@@ -24,6 +24,7 @@
 2. We will talk about the format of creating an agenda in each week. 
 3. We will talk about changing our weekly meeting day.
 4. We will talk about changing the place of our weekly meeting place.
+5.
 
 ### Discussions
 ---------------
