@@ -36,6 +36,10 @@
 
 ### Actions
 -------
-1.
-2.
-3.
+| #     | Asignee  | Action   | Deadline  |
+| :---: | :---:    | :---:    | :---:     |
+| 1     | person A | action A | date&time |
+| 2     | person B | action B | date&time |
+| 3     | person C | action C | date&time |
+| 4     | person D | action D | date&time |
+| 5     | everyone | action E | date&time |
