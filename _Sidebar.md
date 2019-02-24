@@ -11,6 +11,9 @@
 * [Irmak Güzey](https://github.com/bounswe/bounswe2019group6/wiki/Irmak-G%C3%BCzey)
 * [Sadullah Gültekin](https://github.com/bounswe/bounswe2019group6/wiki/Sadullah-G%C3%BCltekin)
 
+### 💻 Project
+1. [Project Requirements](https://github.com/bounswe/bounswe2019group6/wiki/Project-Requirements)
+
 ### 📆 Meeting Notes
 
 1. [Meeting Notes #1](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%231)
