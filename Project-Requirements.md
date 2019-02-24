@@ -19,12 +19,12 @@
   * Users shall be able to set alerts in order to follow other users or trading equipment
   * Users shall have at least one portfolio
   * Users shall be able to rename their portfolio and add any trading equipment they want to their portfolio
-* **1.2 Features specific to Trader user**
+* **1.1.1 Features specific to Trader user**
   * Trader users shall be able to trade/invest trading equipment
   * Trader users shall have "My Investments" section
   * Trader users shall be able to make a buy/sell order for a specified rate, and set stop/loss limits.
   * Trader users shall provide their international bank account number(IBAN) in order to trade/invest
-* **1.3 System Features**
+* **1.2 System Features**
   * System shall notify users in accordance with their alerts
   * System shall support searching for users and trading equipment
   * System shall support different type of searching criteria
