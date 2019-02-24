@@ -1,18 +1,30 @@
 # Glossary
-### **User**
+#### **Functional Requirements**
+*description*
+#### **Non-Functional Requirements**
+*description*
+#### **User**
 A person who is capable of interacting with system via an interface.
 *  **Types**
    * **Trader**: *description*
    * **Basic**: *description*
    * **Guest**: *description*
-*description*
 * **Properties**
-   * Portfolio
-   * Profile
-   * History
-### **Events**
-### **Articles**
-### **Significance Levels**
+   * **Portfolio**: *description*
+   * **Profile**: *descritiption*
+   * **History**: *description*
+#### **Trading Equipment**
+*description*
+* **Prediction**: *description*
+#### **Events**
+*description*
+* **Significance Levels**: *description*
+#### **Articles**
+*description*
+#### **Strong Password**
+*description*
+
+***
 
 # Requirements
 ## 1.Functional Requirements
