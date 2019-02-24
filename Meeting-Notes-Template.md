@@ -36,7 +36,7 @@
 
 ### Actions
 -------
-| #     | Asignee  | Action   | Deadline  |
+| #     | Assignee  | Action   | Deadline  |
 | :---: | :---:    | :---:    | :---:     |
 | 1     | person A | action A | date&time |
 | 2     | person B | action B | date&time |
