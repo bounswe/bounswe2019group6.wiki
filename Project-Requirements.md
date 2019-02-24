@@ -1,6 +1,18 @@
 # Glossary
-*glossary section will be updated*
-
+### **User**
+A person who is capable of interacting with system via an interface.
+*  **Types**
+   * **Trader**: *description*
+   * **Basic**: *description*
+   * **Guest**: *description*
+*description*
+* **Properties**
+   * Portfolio
+   * Profile
+   * History
+### **Events**
+### **Articles**
+### **Significance Levels**
 
 # Requirements
 ## 1.Functional Requirements
