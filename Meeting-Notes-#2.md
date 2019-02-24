@@ -39,8 +39,10 @@
 
 ### Actions
 -------
-1. Everyone will read the assignment thoroughly and try to understand the general picture of the project until 20.02.2019
-2. Enes Özcan will add table to meeting note template/actions section. **Deadline:** 25.02.2019 - 23.59
-3. Baran Deniz Korkmaz will add the actions table into Meeting Notes of Week1&2 **Deadline:** 25.02.2019 - 23.59
-3. Burak İkan Yıldız will create and edit Project Requirement Analysis Page. **Deadline:** 25.02.2019 - 23.59
-4. Mustafa Kurt will create Glossary Page Template. **Deadline:** 04.03.2019 - 23.59
+| #     | Assignee            | Action                                              | Deadline         |
+| :---: | :---:               | :---:                                               | :---:            |
+| 1     | All Members         | Gaining an insight into the project                 | 20.02.2019 23.59 |
+| 2     | Enes Özcan          | Designing the template of actions table             | 23.02.2019 23.59 |
+| 3     | Baran Deniz Korkmaz | Creating the actions table of week1&2               | 24.02.2019 23.59 |
+| 4     | Burak İkan Yıldız   | Creating and editting the project requirements page | 25.02.2019 23.59 |
+| 5     | Mustafa Kurt        | Creating the template of the glossary page          | 04.03.2019 23.59 |
