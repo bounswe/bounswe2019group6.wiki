@@ -23,3 +23,6 @@
 * [Repository Research](https://github.com/bounswe/bounswe2019group6/wiki/Repositories)
 * [Git Handbook](https://try.github.io/)
 * [Git Tutorial Video](https://www.youtube.com/watch?v=1ffBJ4sVUb4&feature=youtu.be)
+
+## Communication Plan
+* [Communication Plan](https://github.com/bounswe/bounswe2019group6/wiki/Communication-Plan)
