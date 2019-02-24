@@ -38,8 +38,24 @@
 
 ### Actions
 -------
-1. Sadullah Gültekin will create issues according to the assignments below until 17/02/2019.
-2. Eray Sezgin will create a Slack channel and invite the team members until 17/02/2019.
+| #     | Assignee            | Action                                     | Deadline         |
+| :---: | :---:               | :---:                                      | :---:            |
+| 1     | Sadullah Gültekin   | Creating the issues                        | 17.02.2019 23.59 |
+| 2     | Eray Sezgin         | Creating a Slack channel                   | 17.02.2019 23.59 |
+| 3     | Irmak Güzey         | Preparing the meeting notes                | 17.02.2019 23.59 |
+| 4     | Irmak Güzey         | Creating a template for next meeting notes | 17.02.2019 23.59 |
+| 5     | Barış Ege Sevgili   | Creating README.md file                    | 17.02.2019 23.59 |
+| 5     | Furkan Nane         | Creating README.md file                    | 17.02.2019 23.59 |
+| 5     | Enes Özcan          | Creating README.md file                    | 17.02.2019 23.59 |
+| 6     | Baran Deniz Korkmaz | Creating the wiki page                     | 17.02.2019 23.59 |
+| 6     | Burak Yüksel        | Creating the wiki page                     | 17.02.2019 23.59 |
+| 6     | Burak İkan Yıldız   | Creating the wiki page                     | 17.02.2019 23.59 |
+| 7     | Mustafa Kurt        | Managing the tags                          | 17.02.2019 23.59 |
+| 8     | All members         | Creating favourite repositories page       | 17.02.2019 23.59 |
+| 9     | All members         | Creating personal bio pages                | 17.02.2019 23.59 |
+
+1. Sadullah Gültekin will create issues according to the assignments below until 17/02/2019.+
+2. Eray Sezgin will create a Slack channel and invite the team members until 17/02/2019.+
 3. Irmak Güzey will modify the meeting notes and create an example template and a sidebar in the wiki page for future meeting notes until 17/02/2019.
 4. Barış Ege Sevgili, Furkan Nane and Enes Özcan will create README.md file until 17/02/2019. 
 5. Baran Deniz Korkmaz, Burak Yüksel and Burak İkan Yıldız will open the wiki page and make the proper modification until 17/02/2019.
