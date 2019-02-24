@@ -1,7 +1,7 @@
 # Welcome to the bounswe2019group6 wiki!
 
 ## About
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We are a group of Boğaziçi University Computer Engineering students, who are currently taking CMPE352 course. This page is the wiki index page of our group which includes links to team members, meeting notes and useful resources. We meet weekly on Wednesdays at 6:30PM and according to meetings, this page is going to be updated.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We are a group of Boğaziçi University Computer Engineering students, who are currently taking CMPE352 course. This page is the wiki index page of our group which includes links to team members, meeting notes and useful resources. We meet weekly on Wednesdays at 6:30PM and according to the meetings, this page will be updated.
 
 ## Team Members
    * [Baran Deniz Korkmaz](https://github.com/bounswe/bounswe2019group6/wiki/Baran-Deniz-Korkmaz)
