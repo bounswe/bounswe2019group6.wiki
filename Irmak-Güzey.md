@@ -11,6 +11,6 @@ ___
 
 ### Contact Info
 ___
-* Email: irmakguzey@boun.edu.tr
+* Email: irmak.guzey@boun.edu.tr
 * Github: [Irmak Güzey](https://github.com/irmakguzey)
 * Linkedin: [Irmak Güzey](https://www.linkedin.com/in/irmak-guzey-6a9010175/)
