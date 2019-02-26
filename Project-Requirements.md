@@ -1,4 +1,15 @@
 # Glossary
+#### **Annotation**
+A note by way of explanation or comment added to a text, diagram or image.
+#### **Events**
+The news about economics  
+* **Significance Levels**: *description*
+#### **Strong Password**
+Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers and symbols.
+#### **Trading Equipment**
+Trading equipment is defined as trade indices, stocks, ETFs, commodities, currencies,
+funds, bonds, and cryptocurrencies.
+* **Prediction**: The predicted states about trading equipment in the future. 
 #### **Traders Platform**
 Traders platform lets people follow and trade indices, stocks, ETFs, commodities, currencies,
 funds, bonds, and cryptocurrencies.The platform will support various interactions, such as
@@ -10,23 +21,12 @@ with their alerts. And, importantly will make predictions about trading equipmen
 A person who is capable of interacting with system via an interface.
 *  **Types**
    * **Guest**: The user who is able to view the price of a trading equipment and read user comments about trading equipment. No Authentication is required.
-   * **Basic**: The user who has capabilities of guest user and is capable of accessing basic functionalities of the platform
-   * **Trader**: The user who has capabilities of basic user and is capable of trading/investing in any trading equipment.
+   * **Basic**: The user who has capabilities of guest user and is capable of accessing basic functionalities of the platform. Authentication is required
+   * **Trader**: The user who has capabilities of basic user and is capable of trading/investing in any trading equipment. Authentication is required
 * **Properties**
    * **Portfolio**: Grouping of financial assets such as stocks, bonds, commodities, currencies and cash equivalents, as well as their fund counterparts, including mutual, exchange-traded and closed funds.
    * **Profile**: A visual display of personal data associated with a specific user
    * **History**: Users' actions about articles, events, tradings/investments such as commenting, rating, selling stocks, following a user.
-#### **Trading Equipment**
-Trading equipment is defined as trade indices, stocks, ETFs, commodities, currencies,
-funds, bonds, and cryptocurrencies.
-* **Prediction**: *description*
-#### **Events**
-*description*
-* **Significance Levels**: *description*
-#### **Articles**
-*description*
-#### **Strong Password**
-*description*
 
 ***
 
