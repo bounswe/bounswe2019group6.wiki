@@ -5,7 +5,7 @@ I am currently a CMPE student in BOĞAZİÇİ university
 - Java
 - Python
 
-## Hobbies
+## Hobbies:
 - Sprinting
 - Singing
 - Writing poems
