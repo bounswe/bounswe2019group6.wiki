@@ -1,17 +1,20 @@
 # Glossary
-#### **Functional Requirements**
-*description*
-#### **Non-Functional Requirements**
-*description*
+#### **Traders Platform**
+Traders platform lets people follow and trade indices, stocks, ETFs, commodities, currencies,
+funds, bonds, and cryptocurrencies.The platform will support various interactions, such as
+sharing ideas (as an article), commenting and rating ideas of other users, commenting about
+trading equipment. Users will be able to follow other users and trading equipment and set
+alerts for certain levels of trading equipment. The system will notify users in accordance
+with their alerts. And, importantly will make predictions about trading equipment.
 #### **User**
 A person who is capable of interacting with system via an interface.
 *  **Types**
+   * **Guest**: The user who is able to view the price of a trading equipment and read user comments about trading equipment. No Authentication is required.
+   * **Basic**: The user who has capabilities of guest user and is capable of accessing basic functionalities of the platform
    * **Trader**: *description*
-   * **Basic**: *description*
-   * **Guest**: *description*
 * **Properties**
    * **Portfolio**: *description*
-   * **Profile**: *descritiption*
+   * **Profile**: *description*
    * **History**: *description*
 #### **Trading Equipment**
 *description*
