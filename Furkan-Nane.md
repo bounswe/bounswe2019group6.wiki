@@ -1,3 +1,14 @@
 I am currently a CMPE student in BOĞAZİÇİ university
 
-mail: furkannane6@gmail.com
+## Languages :
+- C++
+- Java
+- Python
+
+## Hobbies
+- Sprinting
+- Singing
+- Writing poems
+
+## Reach me:
+Mail: furkannane6@gmail.com
