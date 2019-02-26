@@ -4,6 +4,8 @@ A note by way of explanation or comment added to a text, diagram or image.
 #### **Events**
 The news about economics  
 * **Significance Levels**: *description*
+#### *Semantic Search*
+Find semantically similar users and trading equipment based on the context information provided in the semantic tags.
 #### **Strong Password**
 Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers and symbols.
 #### **Trading Equipment**
