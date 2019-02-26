@@ -13,9 +13,9 @@ A person who is capable of interacting with system via an interface.
    * **Basic**: The user who has capabilities of guest user and is capable of accessing basic functionalities of the platform
    * **Trader**: The user who has capabilities of basic user and is capable of trading/investing in any trading equipment.
 * **Properties**
-   * **Portfolio**: *description*
-   * **Profile**: *description*
-   * **History**: *description*
+   * **Portfolio**: Grouping of financial assets such as stocks, bonds, commodities, currencies and cash equivalents, as well as their fund counterparts, including mutual, exchange-traded and closed funds.
+   * **Profile**: A visual display of personal data associated with a specific user
+   * **History**: Users' actions about articles, events, tradings/investments such as commenting, rating, selling stocks, following a user.
 #### **Trading Equipment**
 Trading equipment is defined as trade indices, stocks, ETFs, commodities, currencies,
 funds, bonds, and cryptocurrencies.
