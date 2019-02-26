@@ -11,13 +11,14 @@ A person who is capable of interacting with system via an interface.
 *  **Types**
    * **Guest**: The user who is able to view the price of a trading equipment and read user comments about trading equipment. No Authentication is required.
    * **Basic**: The user who has capabilities of guest user and is capable of accessing basic functionalities of the platform
-   * **Trader**: *description*
+   * **Trader**: The user who has capabilities of basic user and is capable of trading/investing in any trading equipment.
 * **Properties**
    * **Portfolio**: *description*
    * **Profile**: *description*
    * **History**: *description*
 #### **Trading Equipment**
-*description*
+Trading equipment is defined as trade indices, stocks, ETFs, commodities, currencies,
+funds, bonds, and cryptocurrencies.
 * **Prediction**: *description*
 #### **Events**
 *description*
