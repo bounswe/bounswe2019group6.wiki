@@ -18,6 +18,7 @@
 
 1. [Meeting Notes #1](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%231)
 2. [Meeting Notes #2](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%232)
+3. [Meeting Notes #3](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%233)
 
 ### 📈  Templates
 
