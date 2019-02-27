@@ -63,8 +63,10 @@
 
 ***
    * ### [Branys](https://github.com/BlueBrain/Brayns) 
-   _Branys is a neuron visualiser under Blue Brain project._
+   _Branys is a neuron visualiser under Blue Brain project. It gives good insight on the morphological structure of neuron cells and their connection._
+
 The Blue Brain Project has made major efforts to create morphologically accurate neurons to simulate sub-cellular and electrical activities, e.g. molecular simulations of neuron biochemistry or multi-scale simulations of neuronal function. Ray-tracing can help to highlight areas of the circuits where cells touch each other and where synapses are being created. In combination with ‘global illumination’, which uses light, shadow, and depth of field effects to simulate photo-realistic images, this technique makes it easier to visualise how the neurons function.
+
 -_Eray Sezgin_
 
 ***
