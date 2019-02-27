@@ -1,34 +1,20 @@
 # Glossary
-#### **Annotation**
-A note by way of explanation or comment added to a text, diagram or image.
-#### **Events**
-The news about economics  
-* **Significance Levels**: *description*
-#### *Semantic Search*
-Find semantically similar users and trading equipment based on the context information provided in the semantic tags.
-#### **Strong Password**
-Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers and symbols.
-#### **Trading Equipment**
-Trading equipment is defined as trade indices, stocks, ETFs, commodities, currencies,
+* **Annotation**: A note by way of explanation or comment added to a text, diagram or image.
+* **Basic User**: The user who has capabilities of guest user and is capable of accessing basic functionalities of the platform. Authentication is required.
+* **Events**: The news about economics.
+* **Guest User**: The user who is able to view the price of a trading equipment and read user comments about trading equipment. No Authentication is required.
+* **History**: Users' actions about articles, events, tradings/investments such as commenting, rating, selling stocks, following a user.
+* **Portfolio**: Grouping of financial assets such as stocks, bonds, commodities, currencies and cash equivalents, as well as their fund counterparts, including mutual, exchange-traded and closed funds.
+* **Prediction**: The predicted states about trading equipment in the future.
+* **Profile**: A visual display of personal data associated with a specific user.
+* **Significance Levels**: The importance of events.
+* **Semantic Search**: Find semantically similar users and trading equipment based on the context information provided in the semantic tags.
+* **Strong Password**: Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers and symbols.
+* **Trading Equipment**: Trading equipment is defined as trade indices, stocks, ETFs, commodities, currencies,
 funds, bonds, and cryptocurrencies.
-* **Prediction**: The predicted states about trading equipment in the future. 
-#### **Traders Platform**
-Traders platform lets people follow and trade indices, stocks, ETFs, commodities, currencies,
-funds, bonds, and cryptocurrencies.The platform will support various interactions, such as
-sharing ideas (as an article), commenting and rating ideas of other users, commenting about
-trading equipment. Users will be able to follow other users and trading equipment and set
-alerts for certain levels of trading equipment. The system will notify users in accordance
-with their alerts. And, importantly will make predictions about trading equipment.
-#### **User**
-A person who is capable of interacting with system via an interface.
-*  **Types**
-   * **Guest**: The user who is able to view the price of a trading equipment and read user comments about trading equipment. No Authentication is required.
-   * **Basic**: The user who has capabilities of guest user and is capable of accessing basic functionalities of the platform. Authentication is required
-   * **Trader**: The user who has capabilities of basic user and is capable of trading/investing in any trading equipment. Authentication is required
-* **Properties**
-   * **Portfolio**: Grouping of financial assets such as stocks, bonds, commodities, currencies and cash equivalents, as well as their fund counterparts, including mutual, exchange-traded and closed funds.
-   * **Profile**: A visual display of personal data associated with a specific user
-   * **History**: Users' actions about articles, events, tradings/investments such as commenting, rating, selling stocks, following a user.
+* **Traders Platform**: Traders platform lets people follow and trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
+* **Trader**: The user who has capabilities of basic user and is capable of trading/investing in any trading equipment. Authentication is required.
+* **User**: A person who is capable of interacting with system via an interface.
 
 ***
 
