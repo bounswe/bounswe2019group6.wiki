@@ -2,7 +2,7 @@
 * **Annotation**: A note by way of explanation or comment added to a text, diagram or image.
 * **Basic User**: The user who has capabilities of guest user and is capable of accessing basic functionalities of the platform. Authentication is required.
 * **Events**: The news about economics.
-* **Guest User**: The user who is able to view the price of a trading equipment and read user comments about trading equipment. No Authentication is required.
+* **Guest**: The user who is able to view the price of a trading equipment and read user comments about trading equipment. No Authentication is required.
 * **History**: Users' actions about articles, events, tradings/investments such as commenting, rating, selling stocks, following a user.
 * **Portfolio**: Grouping of financial assets such as stocks, bonds, commodities, currencies and cash equivalents, as well as their fund counterparts, including mutual, exchange-traded and closed funds.
 * **Prediction**: The predicted states about trading equipment in the future.
