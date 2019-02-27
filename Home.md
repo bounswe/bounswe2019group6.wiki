@@ -28,4 +28,6 @@
    * [Irmak Güzey](https://github.com/bounswe/bounswe2019group6/wiki/Irmak-G%C3%BCzey)
    * [Sadullah Gültekin](https://github.com/bounswe/bounswe2019group6/wiki/Sadullah-G%C3%BCltekin) _(Communicator)_
 
+***
+
 ![img_20190227_183324](https://user-images.githubusercontent.com/16756389/53513924-824d6280-3ad7-11e9-91e1-dd417a5c12d8.jpg)
