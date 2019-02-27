@@ -3,18 +3,6 @@
 ## About
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We are a group of Boğaziçi University Computer Engineering students, who are currently taking CMPE352 course. This page is the wiki index page of our group which includes links to team members, meeting notes and useful resources. We meet weekly on Wednesdays at 6:30PM and according to the meetings, this page will be updated.
 
-## Team Members
-   * [Baran Deniz Korkmaz](https://github.com/bounswe/bounswe2019group6/wiki/Baran-Deniz-Korkmaz)
-   * [Barış Ege Sevgili](https://github.com/bounswe/bounswe2019group6/wiki/Barış-Ege-Sevgili)
-   * [Burak Yüksel](https://github.com/bounswe/bounswe2019group6/wiki/Burak-Y%C3%BCksel)
-   * [Burak İkan Yıldız](https://github.com/bounswe/bounswe2019group6/wiki/Burak-%C4%B0kan-Y%C4%B1ld%C4%B1z)
-   * [Fatih Mustafa Kurt](https://github.com/bounswe/bounswe2019group6/wiki/Fatih-Mustafa-Kurt)
-   * [Furkan Nane](https://github.com/bounswe/bounswe2019group6/wiki/Furkan-Nane)
-   * [Enes Turan Özcan](https://github.com/bounswe/bounswe2019group6/wiki/Enes-Ozcan)
-   * [Eray Sezgin](https://github.com/bounswe/bounswe2019group6/wiki/Eray-Sezgin)
-   * [Irmak Güzey](https://github.com/bounswe/bounswe2019group6/wiki/Irmak-G%C3%BCzey)
-   * [Sadullah Gültekin](https://github.com/bounswe/bounswe2019group6/wiki/Sadullah-G%C3%BCltekin) _(Communicator)_
-
 ## Meeting Notes
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%231) - 12/02/2019 
 * [Meeting Notes #2](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%232) - 20/02/2019
@@ -27,3 +15,15 @@
 
 ## Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2019group6/wiki/Communication-Plan)
+
+## Team Members
+   * [Baran Deniz Korkmaz](https://github.com/bounswe/bounswe2019group6/wiki/Baran-Deniz-Korkmaz)
+   * [Barış Ege Sevgili](https://github.com/bounswe/bounswe2019group6/wiki/Barış-Ege-Sevgili)
+   * [Burak Yüksel](https://github.com/bounswe/bounswe2019group6/wiki/Burak-Y%C3%BCksel)
+   * [Burak İkan Yıldız](https://github.com/bounswe/bounswe2019group6/wiki/Burak-%C4%B0kan-Y%C4%B1ld%C4%B1z)
+   * [Fatih Mustafa Kurt](https://github.com/bounswe/bounswe2019group6/wiki/Fatih-Mustafa-Kurt)
+   * [Furkan Nane](https://github.com/bounswe/bounswe2019group6/wiki/Furkan-Nane)
+   * [Enes Turan Özcan](https://github.com/bounswe/bounswe2019group6/wiki/Enes-Ozcan)
+   * [Eray Sezgin](https://github.com/bounswe/bounswe2019group6/wiki/Eray-Sezgin)
+   * [Irmak Güzey](https://github.com/bounswe/bounswe2019group6/wiki/Irmak-G%C3%BCzey)
+   * [Sadullah Gültekin](https://github.com/bounswe/bounswe2019group6/wiki/Sadullah-G%C3%BCltekin) _(Communicator)_
