@@ -23,6 +23,7 @@
 1. We will talk about this week's assignment and their content.
 2. We will talk about the feedback we had and how to fix the problems mentioned.
 3. We will discuss and decide who to assign to fix the problems and do the assignment.
+4. We will talk about the missing details of our documentation and design.
 
 ### Discussions
 ---------------
@@ -32,6 +33,7 @@
 4. We talked about the content of the new assignments and briefly decided how-to-do it.
 5. We discussed who should write new scenarios for this week's requirements elicitation. We decided that Baris Ege Sevgili, Burak Yuksel and Irmak Guzey will write scenarios. 
 6. We discussed who should create the mockups of the written scenarios and decided that Eray Sezgin, Enes Ozcan and Sadullah Gultekin will create the mockups.
+7. We decided who to assign to create the page for the questions we asked to the customer and the answers they gave. Furkan Nane will create the questions-answers page.
 
 ### Actions
 -------
@@ -50,3 +52,4 @@
 | 11     | Sadullah Gultekin | Create the web mock-ups according to the scenarios. | 03.03.2019 |
 | 12     | Enes Ozcan | Create the web mock-ups according to the scenarios. | 03.03.2019 |
 | 13     | Eray Sezgin | Create the android mock-ups according to the scenarios. | 03.03.2019 |
+| 14     | Furkan Nane | Create questions-answers page for the customer questions. | 03.03.2019 |
