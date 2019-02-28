@@ -99,25 +99,21 @@ funds, bonds, and cryptocurrencies.
 </details>
 
 
-
-
 ## 2.Non-functional Requirements
-_NONFUNCTIONAL REQUIREMENTS NEED TO BE UPDATED IN ACCORDANCE WITH FUNCTIONAL REQUIREMENTS BASED ON CUSTOMER FEEDBACK_
 
-* **2.1 Security**
-  * System shall respect and consider the personal information issues
-  * System shall be invulnerable against potential SQL injection, XSS attacks and DDOS attacks.
-  * System shall force users to use strong passwords.
-  * System shall protect users' information included their password in secure way and place.
-  * System shall backup periodically.
-* **2.2 Availability and Accessibility**
-  * The system shall have a native web and native mobile client.
-  * The system shall be deployable on a remote and manually configurable server.
-  * The website and the mobile application shall be available in English.
-  * The system shall support UTF-8(Unicode) charset.
-* **2.3 Annotation**
-  * System shall support W3C Web Annotation Data Model and follow W3C Web Annotation Protocol so that the contents can be annotated by users
-  * System shall follow the standards introduced by the W3C
+<details>
+<summary><strong>2.1 Privacy</strong></summary>
+
+* **2.1.1** The user shall be able to respond follow request before following is activated.
+* **2.1.2** The user shall be able to choose whether he/she wants his/her profile to be public or private.
+</details>
+
+<details>
+<summary><strong>2.2 Security</strong></summary>
+
+* **2.2.1** Financial Transactions shall be reliable and secured from attackers.
+* **2.2.2**
+</details>
 
 ## Questions
 * What is the content of commodities?
