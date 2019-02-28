@@ -102,22 +102,48 @@ funds, bonds, and cryptocurrencies.
 ## 2.Non-functional Requirements
 
 <details>
-<summary><strong>2.1 Privacy</strong></summary>
+<summary><strong>2.1 Accessibility and Availability</strong><summary>
 
-* **2.1.1** The user shall be able to respond follow request before following is activated.
-* **2.1.2** The user shall be able to choose whether he/she wants his/her profile to be public or private.
+* **2.1.1** The system shall have a native web and native mobile client.
+* **2.1.2** The system shall be deployable on a remote and manually configurable server.
+* **2.1.3** The website and the mobile application shall be available in English.
+* **2.1.4** The system shall support UTF-8(Unicode) charset.
 </details>
 
 <details>
-<summary><strong>2.2 Security</strong></summary>
+<summary><strong>2.2 Annotations</strong></summary>
 
-* **2.2.1** Financial Transactions shall be reliable and secured from 
-* **2.2.2** System shall be invulnerable against potential SQL injection, XSS attacks and DDOS attacks.
-* **2.2.3** System shall force users to use strong passwords, which must be consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers and symbols.
-* **2.2.4** System shall protect users' information by denying any unauthorized accesses.
-* **2.2.5** System shall store hashed version of user sign in password and don't store the password itself in anyhow.
-* **2.2.6** System shall backup all data to locally accessible storage after each week.
-* **2.2.7** System shall encrypt every connection and data transfer by using latest version of TSL encryption.
+* **2.2.1** System shall support W3C Web Annotation Data Model and follow W3C Web Annotation Protocol so that the contents can be annotated by users.
+* **2.2.2** System shall follow the standards introduced by the W3C.
+</details>
+
+<details>
+<summary><strong>2.3 Performance</strong></summary>
+
+* **2.3.1** System shall respond to request in at most 5 seconds.
+* **2.3.2** System shall use queue system to reduce response time.
+* **2.3.3** System should cache the commonly used contents to reduce response time.
+* **2.3.4** Native Android app and web app should run smoothly and use low system resources. //CHECK IT
+</details>
+
+<details>
+<summary><strong>2.4 Privacy</strong></summary>
+
+* **2.4.1** The user shall be able to respond follow request before following is activated.
+* **2.4.2** The user shall be able to choose whether he/she wants his/her profile to be public or private.
+</details>
+
+<details>
+<summary><strong>2.5 Security</strong></summary>
+
+* **2.5.1** Financial Transactions shall be reliable and secure.
+* **2.5.2** System shall be invulnerable against potential SQL injection, XSS attacks and DDOS attacks.
+* **2.5.3** System shall force users to use strong passwords, which must be consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers and symbols.
+* **2.5.4** System shall protect users' information by denying any unauthorized accesses.
+* **2.5.5** System shall store hashed version of user sign in password and don't store the password itself in anyhow.
+* **2.5.6** System shall backup all data to locally accessible storage after each week.
+* **2.5.7** System shall encrypt every connection and data transfer by using latest version of TSL encryption.
+* **2.5.8** The deployment server must be secured from any possible attack types, such as open port issues.
 </details>
 
 ## Questions
