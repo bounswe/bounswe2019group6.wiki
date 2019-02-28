@@ -20,7 +20,7 @@ funds, bonds, and cryptocurrencies.
 
 # Requirements
 ## 1.Functional Requirements
-<ul>
+
 <details>
 <summary>
 <strong>1.1 User Requirements</strong></summary>
@@ -68,55 +68,42 @@ funds, bonds, and cryptocurrencies.
     * 1.1.7.4. Trading users shall be able to create a buy order for a trading equipment for a specified rate in my investments page.
     * 1.1.7.5. Trading users shall be able to set stop/loss limits on trading equipment in my investments page.
 * **1.1.8. Profit/Loss Section**
-    * Users shall have a profit/loss section which is private to each user. 
-    * Users shall be able to see profit/loss in terms of currency chosen by user.
-    * Users shall be able to manually enter investments to see calculated profit/loss.
+    * 1.1.8.1. Users shall have a profit/loss section which is private to each user. 
+    * 1.1.8.2. Users shall be able to see profit/loss in terms of currency chosen by user.
+    * 1.1.8.3. Users shall be able to manually enter investments to see calculated profit/loss.
 
 </details>
 
-<ul>
+
 <details>
 <summary>
 <strong>1.2 System Requirements</strong></summary>
 
-* **1.2.1. Guests**
-    * 1.2.1.1.
-
+* **1.2.1. Events**
+    * 1.2.1.1 System shall provide an "Events" section in which there are economic events, articles, news that is fetched from a third-party source.
+    * 1.2.1.2. System shall assign different significance levels for economic events.
+    * 1.2.1.3. Events shall be updated daily.
+* **1.2.2. Search**
+    * 1.2.2.1. System shall support searching for users and trading equipment.
+    * 1.2.2.2. System shall support different type of searching criteria.
+    * 1.2.2.3. System shall support semantic search based on the context of information.
+    * 1.2.2.4. System shall support location-based search (be able to filter users based on city or district).
+    * 1.2.2.5. System shall support filtering events depend on their significance.
+* **1.2.3. Notification & Recommendation**
+    * 1.2.3.1. System shall notify users in accordance with their alerts
+    * 1.2.3.2. System shall recommend articles, trading equipment, commodities for the users based on their history in the system.
+* **1.2.4. Trading**
+    * 1.2.4.1. System shall provide a "Trading" section where Trader users can buy/sell commodities, trading equipment.
+    * 1.2.4.2. System shall automatically detects when a trader make a transaction and update his/her portfolio.
+    * 1.2.4.3. System shall highlight the commodities that are trend or the user may be interested in based on his/her history.
 </details>
 
 
 
-* Users shall be able to sign up by providing name, surname, e-mail address, a valid password, identity number and specifying their location via Google Maps.
-  * Users should be able to sing up by Google account.
-  * Already signed users shall be able to sign in by specifying their e-mail address and password.
-  * Already signed users should be able to sign in via Google account. 
-  * Users shall be able to be either basic user or trader.
-  * Basic users shall be able to upgrade their account to trader whenever they wish.
-  * Users shall be able to follow other users and trading equipment
-  * Users shall be able to have either a public profile or a private profile.
-  * Users who wishes to follow another user with private profile shall wait until follow request is accepted
-  * Users shall be able to share ideas by article, comment and rate ideas of other users, and comment about trading equipment
-  * Users shall be able to make predictions about trading equipment and their prediction success rate shall be visible in their profile whether it is public or private profile.
-  * Users shall be able to set alerts in order to follow other users or trading equipment
-  * Users shall have at least one portfolio
-  * Users shall be able to rename their portfolio and add any trading equipment they want to their portfolio
-* **1.1.1 Features specific to Trader user**
-  * Trader users shall be able to trade/invest trading equipment
-  * Trader users shall have "My Investments" section
-  * Trader users shall be able to make a buy/sell order for a specified rate, and set stop/loss limits.
-  * Trader users shall provide their international bank account number(IBAN) in order to trade/invest
 
-* **1.2 System Features**
-  * System shall notify users in accordance with their alerts
-  * System shall support searching for users and trading equipment
-  * System shall support different type of searching criteria
-  * System shall support semantic search based on the context of information
-  * System shall support location-based search (be able to filter users based on city or district)
-  * System shall provide an "Events" section in which there are economic articles, news
-  * System shall assign different significance levels for economic events
-  * System shall include a recommendation system for the users based on their histories.
-  * The system shall provide predictions about trading equipment.
 ## 2.Non-functional Requirements
+_NONFUNCTIONAL REQUIREMENTS NEED TO BE UPDATED IN ACCORDANCE WITH FUNCTIONAL REQUIREMENTS BASED ON CUSTOMER FEEDBACK_
+
 * **2.1 Security**
   * System shall respect and consider the personal information issues
   * System shall be invulnerable against potential SQL injection, XSS attacks and DDOS attacks.
