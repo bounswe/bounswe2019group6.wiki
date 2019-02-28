@@ -31,3 +31,5 @@
 ***
 
 ![img_20190227_183324](https://user-images.githubusercontent.com/16756389/53513924-824d6280-3ad7-11e9-91e1-dd417a5c12d8.jpg)
+
+_Left to right: Fatih Mustafa Kurt, Barış Ege Sevgili, Eray Sezgin, Enes Turan Özcan, Irmak Güzey, Baran Deniz Korkmaz, Burak İkan Yıldız, Burak Yüksel, Sadullah Gültekin_
