@@ -102,7 +102,7 @@ funds, bonds, and cryptocurrencies.
 ## 2.Non-functional Requirements
 
 <details>
-<summary><strong>2.1 Accessibility and Availability</strong><summary>
+<summary><strong>2.1 Accessibility and Availability</strong></summary>
 
 * **2.1.1** The system shall have a native web and native mobile client.
 * **2.1.2** The system shall be deployable on a remote and manually configurable server.
