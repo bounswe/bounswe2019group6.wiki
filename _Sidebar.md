@@ -12,7 +12,9 @@
 * [Sadullah Gültekin](https://github.com/bounswe/bounswe2019group6/wiki/Sadullah-G%C3%BCltekin)
 
 ### 💻 Project
-1. [Project Requirements](https://github.com/bounswe/bounswe2019group6/wiki/Project-Requirements)
+
+1. [Project Description](https://github.com/bounswe/bounswe2019group6/blob/master/resources/project-description-Spring20182019_TradersPlatform.pdf)
+2. [Project Requirements](https://github.com/bounswe/bounswe2019group6/wiki/Project-Requirements)
 
 ### 📆 Meeting Notes
 
