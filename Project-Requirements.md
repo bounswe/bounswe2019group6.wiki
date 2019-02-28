@@ -26,16 +26,63 @@ funds, bonds, and cryptocurrencies.
 <strong>1.1 User Requirements</strong></summary>
 
 * **1.1.1. Guests**
-    * Guests shall only view the price of trading equipment.
-    * Guests shall browse economical articles, trading equipment and read comments about them.
+    * 1.1.1.1. Guests shall be able to only view the price of trading equipment.
+    * 1.1.1.2. Guests shall be able to browse economical articles, trading equipment and read comments about them.
 * **1.1.2. Login & Registration**
-    * Users shall be able to create an account by providing his/her username, e-mail and password.
-    * Registered users shall be able to login to the application by providing his/her username or email and password.
-    * Users should be able to sign up via Google account.
-    * Already signed users should be able to sign in via Google account.
-* **1.1.3. 
+    * 1.1.2.1. Users shall be able to create an account by providing his/her username, e-mail, password and location using Google Maps.
+    * 1.1.2.2. Registered users shall be able to login to the application by providing his/her username or email and password.
+    * 1.1.2.3. Users should be able to sign up via Google account.
+    * 1.1.2.4. Already signed users should be able to sign in via Google account.
+    * 1.1.2.5. User shall validate account via e-mail.
+    * 1.1.2.6. The users who want to be trader user shall provide their IBAN number. 
+* **1.1.3. User Follow System**
+    * 1.1.3.1. User shall be able to follow other users directly if the user's profile is public.
+    * 1.1.3.2. User shall be able to send follow request to users that have private profile, and shall wait to request to be accepted.
+    * 1.1.3.3. User shall be able to accept or reject the following requests.
+    * 1.1.3.4. User shall be able to follow trading equipment.
+    * 1.1.3.5. User shall be able to set alerts for certain levels of trading equipment
+* **1.1.4. Portfolio System**
+    * 1.1.4.1. Users shall have at least one portfolio.
+    * 1.1.4.2. Users shall be able to create/delete his/her portfolios.
+    * 1.1.4.3. Users shall be able to change the name of his/her portfolios.
+    * 1.1.4.4. Users shall be able to add/delete new trading equipment to his/her portfolio.
+* **1.1.5. Trading Equipment System**
+    * 1.1.5.1. Users shall be able to read/rate other users' articles, comments about trading equipment.
+    * 1.1.5.2. Users shall be able to write new articles, comments and make prediction about trading equipment.
+    * 1.1.5.3. Users shall be able to edit/delete his/her articles comments.
+    * 1.1.5.3. Trader users shall be able to trade trading equipment, commodity.
+    * 1.1.5.4. Trader users shall be able to set stop/loss limits.
+* **1.1.6. Profile Page**
+    * 1.1.6.1. Users shall be able to make their profile public or private.
+    * 1.1.6.2. Users shall be able to see their own portfolios in their profile page.
+    * 1.1.6.3. Users shall be able to edit their own bio in profile page.
+    * 1.1.6.4. Users shall be able to reach their own followers and following list and their old articles/comments.
+    * 1.1.6.5. Users shall be able to see their own prediction success rate.
+    * 1.1.6.6. Users shall be able to see other users' prediction success rate in their profile.
+    * 1.1.6.7. Users shall be able to see other users' followers, articles, following list if the profile is public or if he/she is his/her friend.
+    * 1.1.6.8. Users shall be able to only see other user's prediction rate if their profile is private and if he/she is not his/her friend.
+* **1.1.7. My Investments Page**
+    * 1.1.7.1. Trading users shall have my investments page.
+    * 1.1.7.2. Basic users shall not have my investments page.
+    * 1.1.7.3. Trading users shall be able to invest on trading equipment in my investments page.
+    * 1.1.7.4. Trading users shall be able to create a buy order for a trading equipment for a specified rate in my investments page.
+    * 1.1.7.5. Trading users shall be able to set stop/loss limits on trading equipment in my investments page.
+* **1.1.8. Profit/Loss Section**
+    * Users shall have a profit/loss section which is private to each user. 
+    * Users shall be able to see profit/loss in terms of currency chosen by user.
+    * Users shall be able to manually enter investments to see calculated profit/loss.
+
 </details>
 
+<ul>
+<details>
+<summary>
+<strong>1.2 System Requirements</strong></summary>
+
+* **1.2.1. Guests**
+    * 1.2.1.1.
+
+</details>
 
 
 
