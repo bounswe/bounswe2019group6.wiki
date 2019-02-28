@@ -111,8 +111,13 @@ funds, bonds, and cryptocurrencies.
 <details>
 <summary><strong>2.2 Security</strong></summary>
 
-* **2.2.1** Financial Transactions shall be reliable and secured from attackers.
-* **2.2.2**
+* **2.2.1** Financial Transactions shall be reliable and secured from 
+* **2.2.2** System shall be invulnerable against potential SQL injection, XSS attacks and DDOS attacks.
+* **2.2.3** System shall force users to use strong passwords, which must be consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers and symbols.
+* **2.2.4** System shall protect users' information by denying any unauthorized accesses.
+* **2.2.5** System shall store hashed version of user sign in password and don't store the password itself in anyhow.
+* **2.2.6** System shall backup all data to locally accessible storage after each week.
+* **2.2.7** System shall encrypt every connection and data transfer by using latest version of TSL encryption.
 </details>
 
 ## Questions
