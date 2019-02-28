@@ -22,6 +22,12 @@
 2. [Meeting Notes #2](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%232)
 3. [Meeting Notes #3](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%233)
 
+### 📜 Assignments
+
+1. [Assignment #1](https://github.com/bounswe/bounswe2019group6/blob/master/resources/assignments/Cmpe352Spring2019Assignment1.pdf)
+2. [Assignment #2](https://github.com/bounswe/bounswe2019group6/blob/master/resources/assignments/CMPE352Spring2019Assignment2.pdf)
+3. [Assignment #3](https://github.com/bounswe/bounswe2019group6/blob/master/resources/assignments/Cmpe352Spring2019Assignment3.pdf)
+
 ### 📈  Templates
 
 * [Meeting Notes Templates](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-Template)
