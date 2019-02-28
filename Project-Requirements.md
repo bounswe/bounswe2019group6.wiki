@@ -20,7 +20,9 @@ funds, bonds, and cryptocurrencies.
 
 # Requirements
 ## 1.Functional Requirements
-* **1.1 User-Related Features**
+<details>
+<summary>
+<strong>1.1 User-Related Features </strong>
   * Users shall be able to sign up by providing name, surname, e-mail address, a valid password, identity number and specifying their location via Google Maps.
   * Users should be able to sing up by Google account.
   * Already signed users shall be able to sign in by specifying their e-mail address and password.
@@ -40,6 +42,7 @@ funds, bonds, and cryptocurrencies.
   * Trader users shall have "My Investments" section
   * Trader users shall be able to make a buy/sell order for a specified rate, and set stop/loss limits.
   * Trader users shall provide their international bank account number(IBAN) in order to trade/invest
+</details>
 * **1.2 System Features**
   * System shall notify users in accordance with their alerts
   * System shall support searching for users and trading equipment
