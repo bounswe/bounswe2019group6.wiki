@@ -21,7 +21,7 @@ Insert photo here
 * What user do in the system step-by-step. (By referring from requirements)
 
 
-# Claire Helfer - Basic User
+# Claire Helfer - Trader User
 
 ![](https://qph.fs.quoracdn.net/main-qimg-ab205c0427d49f8fd0772f1f418f3588)
 
@@ -42,19 +42,21 @@ Insert photo here
 
 ## User Story
 
-* Claire has been observing very carefully the way each person lives in the apartment. And even though she doesn't know a lot about economics, indices, stocks etc.. she knows what are the weaknesses and strengths of each person in the apartment. Since most of the residents are rich they have accounts in the traders platform. Claire **follows all of them** (since they are pretentious their profiles are public), **makes sure that they know everything that is going on in the economics world** (by letting them know when they go to their houses each evening) and by analyzing theirs she makes the best decision **while also making sure that they don't know she is stealing their ideas**. Since she can't effort to have a computer **Claire does all of this through her phone**.
+* Claire has been observing very carefully the way each person lives in the apartment. And even though she doesn't know a lot about economics, indices, stocks etc.. she knows what are the weaknesses and strengths of each person in the apartment. Since most of the residents are rich they have accounts in the traders platform. Claire **follows all of them** (since they are pretentious their profiles are public), **makes sure that they know everything that is going on in the economics world** (by letting them know when they go to their houses each evening) and by analyzing theirs she makes the best decision which include **choosing what to trade** and **where to put stop/loss limits**. And while doing all this she also **makes sure that they don't know she is stealing their ideas**. And since she can't effort to have a computer **Claire does all of this through her phone**.
 
 ## Acceptance Criteria
 
-* System enables Claire to search users by tags. (---)
-* System enables Claire to filter search results according to their location. (---)
-* System enables Claire to follow every event in different significance level. (---)
-* System lets Claire know whenever a new event is updated. (---)
-* Claire is able to login by providing her username and password. (---)
-* Claire is able to follow other residents in the apartment. (---)
-* Claire is able to make her profile private. (---)
-* Claire is able not to let anyone follow her profile. (---) 
-
+1. Claire is able to login by providing her username and password. (1.1.2.2)
+2. Claire is able to make her profile private. (1.1.6.1)
+3. System enables Claire to follow different economic events, articles and news. (1.2.1.1)
+4. System shall assign different significance levels for economic events. (1.2.1.2)
+5. System enables Claire to search users by tags. (1.2.2.1)
+6. System enables Claire to filter search results according to their location. (1.2.2.4)
+7. Claire is able to follow other residents in the apartment. (1.1.3.1)
+8. Claire is able not to let anyone follow her profile. (1.1.3.3)
+9. Claire shall provide an IBAN number to the system. (1.1.2.6)
+10. Claire is able to create a buy order for a trading equipment for a specified rate in _my investments page_. (1.1.7.4)
+11. Claire is able to set stop/loss limits on trading equipment in _my investments page_. (1.1.7.5)
 
 # Huseyin Gozukara - Guest
 
