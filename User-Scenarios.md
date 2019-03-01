@@ -37,12 +37,20 @@ Insert photo here
 
 ## Goals
 
-* Claire wants to get rich and get rid of the apartment she is living.
+* Wants to get rich 
+* Tries to get rid of the apartment she is living.
 
 ## User Story
 
-* Claire has been observing very carefully the way each person lives in the apartment. And even though she doesn't know a lot about economics, indices, stocks etc.. she knows what are the weaknesses and strengths of each person in the apartment. Since most of the residents are rich they have accounts in the traders platform. Claire follows all of them (since they are pretentious their profiles are public), makes sure that they know everything that is going on in the economics world (by letting them know when they go to their houses each evening) and by analyzing their decisions she makes the best decision while also making sure that they don't know she is stealing their ideas. 
+* Claire has been observing very carefully the way each person lives in the apartment. And even though she doesn't know a lot about economics, indices, stocks etc.. she knows what are the weaknesses and strengths of each person in the apartment. Since most of the residents are rich they have accounts in the traders platform. Claire **follows all of them** (since they are pretentious their profiles are public), **makes sure that they know everything that is going on in the economics world** (by letting them know when they go to their houses each evening) and by analyzing theirs she makes the best decision **while also making sure that they don't know she is stealing their ideas**. Since she can't effort to have a computer **Claire does all of this through her phone**.
 
 ## Acceptance Criteria
 
-* What user do in the system step-by-step. (By referring from requirements)
+* System enables Claire to search users by tags. (---)
+* System enables Claire to filter search results according to their location. (---)
+* System enables Claire to follow every event in different significance level. (---)
+* System lets Claire know whenever a new event is updated. (---)
+* Claire is able to login by providing her username and password. (---)
+* Claire is able to follow other residents in the apartment. (---)
+* Claire is able to make her profile private. (---)
+* Claire is able not to let anyone follow her profile. (---) 
