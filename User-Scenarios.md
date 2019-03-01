@@ -90,7 +90,7 @@ Insert photo here
 * Satoshi is able to go to his profile page section from home page. **
 * System enables Satoshi to see the articles,economic events and news from the home page. **
 * System shows the guess success rate of the basic/trader users', in their profile pages, publicly. (1.1.6.5)
-* System shows the number of follower and following of the basic/trader users', in their profile pages, publicly. (1.1.6.4)**
+* System shows the number of follower and following of the basic/trader users', in their profile pages, publicly. (1.1.6.4)
 * Satoshi is able to go to analysis section from home page***
 * Satoshi is able to write and share analysis about any commodity as a basic user(also traders can do that) (1.1.5.2)
 * Satoshi is able to pick the area (a specific currency, fund, stock etc.) that he writes his analysis on.  (1.1.5.2)
