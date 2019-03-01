@@ -58,6 +58,45 @@ Insert photo here
 10. Claire is able to create a buy order for a trading equipment for a specified rate in _my investments page_. (1.1.7.4)
 11. Claire is able to set stop/loss limits on trading equipment in _my investments page_. (1.1.7.5)
 
+# Satoshi Shelby - Basic User (so called "basic")
+
+![](https://amp.businessinsider.com/images/5377a4a169bedd5f6f50be55-1536-1152.jpg)
+
+## Persona
+
+* Satoshi Shelby
+* 36 years old
+* Men
+* White collar/ Market analyst
+* Overweening
+* Works 9 a.m. to 7 p.m. in a plaza 
+* He believes he deserve more than his current position in the company
+* Lives penuriously, under the pressure of his wife about not to trade cryptocurrencies (She thinks its a ponzi scheme)
+
+## Goals
+
+* Needs to follow the trends
+* Sharing his predictions and earn repetition then get a raise by this way  
+
+## User Story
+
+* Satoshi is a member of the Trader Platform for a long time. The last time he checks his profile, he sees that his success rate hit to 75% and got 10k+ follower. He decides to crown that success with a new well-examined guess as a gift to his followers. He checks the latest news from the portal and sees that ÇiftlikBank started to use ETH for transactions. Based on it Satoshi posts an advanced analysis about the weekly trend of ETH (Etherium) 
+
+
+
+## Acceptance Criteria
+
+* Satsohi is able to login by providing his username and password. (1.1.2.2)
+* Satoshi is able to go to his profile page section from home page. **
+* System enables Satoshi to see the articles,economic events and news from the home page. **
+* System shows the guess success rate of the basic/trader users', in their profile pages, publicly. (1.1.6.5)
+* System shows the number of follower and following of the basic/trader users', in their profile pages, publicly. (1.1.6.4)**
+* Satoshi is able to go to analysis section from home page***
+* Satoshi is able to write and share analysis about any commodity as a basic user(also traders can do that) (1.1.5.2)
+* Satoshi is able to pick the area (a specific currency, fund, stock etc.) that he writes his analysis on.  (1.1.5.2)
+
+
+
 # Huseyin Gozukara - Guest
 
 Insert photo here
