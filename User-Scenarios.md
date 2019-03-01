@@ -30,7 +30,8 @@ Insert photo here
 * Claire Helfer
 * 31 years old
 * Woman
-* Doorman
+* Doorwoman
+* Ambitious and smart
 * Lives alone in a basement of a very luxurious apartment
 * She is not happy with the way she lives and her job
 
@@ -40,7 +41,7 @@ Insert photo here
 
 ## User Story
 
-* A story about why this user is using our system. (From his own words)
+* Claire has 
 
 ## Acceptance Criteria
 
