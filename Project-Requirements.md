@@ -50,9 +50,8 @@ funds, bonds, and cryptocurrencies.
     * 1.1.5.1. Users shall be able to read/rate other users' articles, comments about trading equipment.
     * 1.1.5.2. Users shall be able to write new articles, comments and make prediction about trading equipment.
     * 1.1.5.3. Users shall be able to edit/delete his/her articles comments.
-    * 1.1.5.4. Basic users shall be able to only exchange currency.
-    * 1.1.5.5. Trader users shall be able to trade trading equipment, commodity.
-    * 1.1.5.6. Trader users shall be able to set stop/loss limits.
+    * 1.1.5.4. Trader users shall be able to trade trading equipment, commodity.
+    * 1.1.5.5. Trader users shall be able to set stop/loss limits.
 * **1.1.6. Profile Page**
     * 1.1.6.1. Users shall be able to make their profile public or private.
     * 1.1.6.2. Users shall be able to see their own portfolios in their profile page.
