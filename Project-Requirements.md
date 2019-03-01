@@ -59,7 +59,7 @@ funds, bonds, and cryptocurrencies.
     * 1.1.6.4. Users shall be able to reach their own followers and following list and their old articles/comments.
     * 1.1.6.5. Users shall be able to see their own prediction success rate.
     * 1.1.6.6. Users shall be able to see other users' prediction success rate in their profile.
-    * 1.1.6.7. Users shall be able to see other users' followers, articles, following list if the profile is public or if he/she is his/her friend.
+    * 1.1.6.7. Users shall be able to see other users' followers, articles, following list if the profile is public or if he/she follows him/her.
     * 1.1.6.8. Users shall be able to only see other user's prediction rate if their profile is private and if he/she is not his/her friend.
 * **1.1.7. My Investments Page**
     * 1.1.7.1. Trading users shall have my investments page.
