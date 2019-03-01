@@ -54,3 +54,32 @@ Insert photo here
 * Claire is able to follow other residents in the apartment. (---)
 * Claire is able to make her profile private. (---)
 * Claire is able not to let anyone follow her profile. (---) 
+
+
+# Huseyin Gozukara - Guest
+
+Insert photo here
+
+## Persona
+
+* Huseyin Gozukara
+* 22 years old
+* College student
+* Has a part-time job
+* Indecisive, hesitant
+* Interested in popular events in technology and economy
+
+## Goals
+
+* Wants to get into the cryptocurrency market
+* Wants to utilize the money he saved and make a profit
+
+## User Story
+
+* Huseyin heard about the cryptocurrency market, which is quickly popularizing by day-to-day fluctuations. He saved some money by working a part-time job and he wants to get into the market with a part of his money. However, he cannot decide on when and which currency he should buy. Therefore, he inspects the price charts, reads the comments about different coins on the web everyday.
+
+## Acceptance Criteria
+
+* Guest is able to search trading equipments. (1.2.2.1)
+* Guest is able to view the price of the trading equipment. (1.1.1.1)
+* Guest is able to browse articles and read comments about trading equipments. (1.1.1.2) 
