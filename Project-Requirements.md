@@ -108,6 +108,7 @@ funds, bonds, and cryptocurrencies.
 * **2.1.2** The system shall be deployable on a remote and manually configurable server.
 * **2.1.3** The website and the mobile application shall be available in English.
 * **2.1.4** The system shall support UTF-8(Unicode) charset.
+* **2.1.5** The web app shall provide support for Screen Reader applications.
 </details>
 
 <details>
