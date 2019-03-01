@@ -23,7 +23,7 @@ Insert photo here
 
 # Claire Helfer - Basic User
 
-Insert photo here
+![](https://qph.fs.quoracdn.net/main-qimg-ab205c0427d49f8fd0772f1f418f3588)
 
 ## Persona
 
@@ -37,11 +37,11 @@ Insert photo here
 
 ## Goals
 
-* Wants to get rich and get rid of the apartment she is living.
+* Claire wants to get rich and get rid of the apartment she is living.
 
 ## User Story
 
-* Claire has 
+* Claire has been observing very carefully the way each person lives in the apartment. And even though she doesn't know a lot about economics, indices, stocks etc.. she knows what are the weaknesses and strengths of each person in the apartment. Since most of the residents are rich they have accounts in the traders platform. Claire follows all of them (since they are pretentious their profiles are public), makes sure that they know everything that is going on in the economics world (by letting them know when they go to their houses each evening) and by analyzing their decisions she makes the best decision while also making sure that they don't know she is stealing their ideas. 
 
 ## Acceptance Criteria
 
