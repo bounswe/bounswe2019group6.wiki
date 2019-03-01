@@ -40,7 +40,7 @@
 | #     | Assignee  | Action   | Deadline  |
 | :---: | :---:    | :---:    | :---:     |
 | 1     | Everyone | Update git profile pictures. | 27.02.2019 - 23.59 |
-| 2     | Deniz Baran Korkmaz | Update the group and everybody's photo in the wiki page.  | 02.03.2019 - 23.59 |
+| 2     | Baran Deniz Korkmaz | Update the group and everybody's photo in the wiki page.  | 02.03.2019 - 23.59 |
 | 3     | Fatih Mustafa Kurt | Fix the glossay page according to the feedback we had. | 28.02.2019 - 23.59 |
 | 4     | Burak Ikan Yildiz | Edit user requirements according to feedback. | 02.03.2019 - 23.59 |
 | 5     | Enes Ozcan | Review and expand the requirements page. | 03.03.2019 - 23.59 |
