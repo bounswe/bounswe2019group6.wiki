@@ -43,13 +43,13 @@
 | 2     | Deniz Baran Korkmaz | Update the group and everybody's photo in the wiki page.  | 02.03.2019 - 23.59 |
 | 3     | Fatih Mustafa Kurt | Fix the glossay page according to the feedback we had. | 28.02.2019 - 23.59 |
 | 4     | Burak Ikan Yildiz | Edit user requirements according to feedback. | 02.03.2019 - 23.59 |
-| 5     | Enes Ozcan | Review and expand the requirements page. | 03.03.2019 |
-| 6     | Sadullah Gultekin | Review and expand the requirements page. | 03.03.2019 |
-| 7     | Baran Deniz Korkmaz | Review and expand the requirements page. | 03.03.2019 |
-| 8     | Burak Yuksel | Write different web scenarios about a guest user. | 01.03.2019 |
-| 9     | Baris Ege Sevgili | Write different web scenarios about a trader user. | 01.03.2019 |
-| 10     | Irmak Guzey | Write different android scenarios about a basic user. | 01.03.2019 |
-| 11     | Sadullah Gultekin | Create the web mock-ups according to the scenarios. | 03.03.2019 |
-| 12     | Enes Ozcan | Create the web mock-ups according to the scenarios. | 03.03.2019 |
-| 13     | Eray Sezgin | Create the android mock-ups according to the scenarios. | 03.03.2019 |
-| 14     | Furkan Nane | Create questions-answers page for the customer questions. | 03.03.2019 |
+| 5     | Enes Ozcan | Review and expand the requirements page. | 03.03.2019 - 23.59 |
+| 6     | Sadullah Gultekin | Review and expand the requirements page. | 03.03.2019 - 23.59 |
+| 7     | Baran Deniz Korkmaz | Review and expand the requirements page. | 03.03.2019 - 23.59 |
+| 8     | Burak Yuksel | Write a web scenario about a guest user. | 01.03.2019 - 23.59 |
+| 9     | Baris Ege Sevgili | Write a web scenario about a basic user. | 01.03.2019 - 23.59 |
+| 10     | Irmak Guzey | Write an android scenario about a trader user. | 01.03.2019 - 23.59 |
+| 11     | Sadullah Gultekin | Create the web mock-ups according to the scenarios. | 03.03.2019 - 23.59 |
+| 12     | Enes Ozcan | Create the web mock-ups according to the scenarios. | 03.03.2019 - 23.59 |
+| 13     | Eray Sezgin | Create the android mock-ups according to the scenarios. | 03.03.2019 - 23.59 |
+| 14     | Furkan Nane | Create questions-answers page for the customer questions. | 03.03.2019 - 23.59 |
