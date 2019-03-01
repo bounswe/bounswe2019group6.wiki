@@ -78,10 +78,11 @@ Insert photo here
 
 ## User Story
 
-* Huseyin heard about the cryptocurrency market, which is quickly popularizing by day-to-day fluctuations. He saved some money by working a part-time job and he wants to get into the market with a part of his money. However, he cannot decide on when and which currency he should buy. Therefore, he inspects the price charts, reads the comments about different coins on the web everyday.
+* Huseyin heard about the cryptocurrency market, which is quickly popularizing by day-to-day fluctuations. He saved some money by working a part-time job and he wants to get into the market with a part of his money. However, he cannot decide on when and which currency he should buy. Therefore, he inspects the price charts, reads the comments about different coins on the web everyday. After many days of observation, he decides to create an account in a website that he can buy/sell cryptocurrencies.
 
 ## Acceptance Criteria
 
 * Guest is able to search trading equipments. (1.2.2.1)
 * Guest is able to view the price of the trading equipment. (1.1.1.1)
 * Guest is able to browse articles and read comments about trading equipments. (1.1.1.2) 
+* Guest is able to register to the system by providing username, e-mail, password, and location using Google Maps. (1.1.2.1)
