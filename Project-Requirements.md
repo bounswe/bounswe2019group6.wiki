@@ -139,7 +139,7 @@ funds, bonds, and cryptocurrencies.
 
 * **2.5.1** Financial Transactions shall be reliable and secure.
 * **2.5.2** System shall be invulnerable against potential SQL injection, XSS attacks and DDOS attacks.
-* **2.5.3** System shall force users to use strong passwords, which must be consist of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers and symbols.
+* **2.5.3** System shall force users to use strong passwords, which must consist of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers and symbols.
 * **2.5.4** System shall protect users' information by denying any unauthorized accesses.
 * **2.5.5** System shall store hashed version of user sign in password and don't store the password itself in anyhow.
 * **2.5.6** System shall backup all data to AWS Storage after each week.
