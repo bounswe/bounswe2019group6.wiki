@@ -30,9 +30,9 @@
 
   **A8:** Yes, the parity of that exact transaction should be calculated via those informations.
 
-* **Q9:** How will we reach events? Who decides an event’s significance level? 
+* **Q9:** Can a user annotate text and image?
 
-  **A9:** Events are sent to our program by a third party application that provides economic events to our application. Third party application decides the significance level of events.
+  **A9:** Yes, a user can annotate text and image.
 
 * **Q10:** What do you mean with ‘user can chase economic events’?
 
@@ -86,10 +86,10 @@
 
   **A22:** TC NO and IBAN is required.
 
-* **Q22:** Should the system support Turkish characters?
+* **Q23:** Should the system support Turkish characters?
 
-  **A22:** Yes, it should support Turkish characters.
+  **A23:** Yes, it should support Turkish characters.
 
-* **Q22:** Can a user annotate text and image?
+* **Q24:** How will we reach events? Who decides an event’s significance level?
 
-  **A22:** Yes, a user can annotate text and image.
+  **A24:** Events are sent to our program by a third party application that provides economic events to our application. Third party application decides the significance level of events.
