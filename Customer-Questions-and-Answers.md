@@ -78,7 +78,7 @@
 
   **A20:** Trader users may see their transaction results by only themselves. It is private, none is allowed to see it.
 
-* **Q21:** Can users clear theit transaction history? 
+* **Q21:** Can users clear their transaction history? 
 
   **A21:** No, they can't clear transaction history.
 
