@@ -1,5 +1,22 @@
 # User Story 1
 
+> Trader User Lorem Ipsum
+
+## Flow
+
+* Step1    
+img here   
+* Step2   
+img here  
+* Step3   
+img here  
+* Step4   
+img here  
+* Step5   
+img here  
+
+# User Story 2
+
 > Basic user Satoshi Shelby celebrates his 10K+ followers with an advanced analysis article upon the last weeks favourite currency Etherium.
 
 ## Flow
@@ -23,39 +40,18 @@
 
 ![SpecificArticlePage](https://user-images.githubusercontent.com/44522401/53682182-26b3ec80-3d04-11e9-9eb0-5849581a9ffb.png)
 
-
-# User Story 2
-
-> Trader User Lorem Ipsum
-
-## Flow
-
-* Step1    
-img here   
-* Step2   
-img here  
-* Step3   
-img here  
-* Step4   
-img here  
-* Step5   
-img here  
-
 # User Story 3
 
-> Guest Lorem Ipsum
+> Guest user Huseyin Gozukara uses the system to get a general idea about the commodities on the market, and decides which one he will make an investment
 
 ## Flow
 
-* Step1    
-img here   
-* Step2   
-img here  
-* Step3   
-img here  
-* Step4   
-img here  
-* Step5   
-img here  
+* Guest enters for the first time to the system. Then he searches for the currency and views the price of them.
 
+![ExplorePage(commodities)](https://user-images.githubusercontent.com/16756389/53687031-4d901400-3d40-11e9-8a5a-7e375aad0b71.png) 
+* Guest also browses some articles and reads the comment of those to get an idea about the things that he can invest
 
+![ExplorePage(articles)](https://user-images.githubusercontent.com/16756389/53687033-51bc3180-3d40-11e9-9858-ca03153fbf6e.png)
+* Guest decides to signed in and enters his personal information in order to utilize his money and make a profit
+
+![Sign-upPage](https://user-images.githubusercontent.com/16756389/53687066-d4dd8780-3d40-11e9-9b98-925cdf0e1d4c.png)
