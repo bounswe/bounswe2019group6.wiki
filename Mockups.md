@@ -1,19 +1,28 @@
 # User Story 1
 
-> Basic User Satoshi Shelby
+> Basic user Satoshi Shelby celebrates his 10K+ followers with an advanced analysis article upon the last weeks favourite currency Etherium.
 
 ## Flow
 
-* Step1    
-img here   
-* Step2   
-img here  
-* Step3   
-img here  
-* Step4   
-img here  
-* Step5   
-img here  
+* Already signed in user logins the system.   
+
+![WelcomePage](https://user-images.githubusercontent.com/44522401/53682177-261b5600-3d04-11e9-9fe2-4d40203f1f6a.png)
+* After he logs in, the system directs him to his profile page and he goes crazy about 10K+ followers.   
+ 
+![ProfilePage](https://user-images.githubusercontent.com/44522401/53682178-261b5600-3d04-11e9-9d67-6df21f42bf8b.png)
+* He navigates to Explore page to see what happens in stock market.   
+
+![ExplorePage](https://user-images.githubusercontent.com/44522401/53682179-261b5600-3d04-11e9-81da-f97101f04fc7.png)
+* The news about Etherium catches his fancy and he starts reading more about that.   
+
+![NewsPage](https://user-images.githubusercontent.com/44522401/53682180-261b5600-3d04-11e9-85ad-7a3a4cf17959.png)
+* Then he decides to write an article about investing in Etherium as a gift to his 10K+ followers.   
+ 
+![NewArticlePage](https://user-images.githubusercontent.com/44522401/53682181-26b3ec80-3d04-11e9-996d-6149f68d8cf7.png)
+* After a short time he publishes his article, thousands of feedbacks are made.   
+
+![SpecificArticlePage](https://user-images.githubusercontent.com/44522401/53682182-26b3ec80-3d04-11e9-9eb0-5849581a9ffb.png)
+
 
 # User Story 2
 
