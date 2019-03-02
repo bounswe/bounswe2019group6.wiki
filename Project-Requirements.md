@@ -128,7 +128,7 @@ funds, bonds, and cryptocurrencies.
 * **2.3.1** System shall respond to request in at most 5 seconds.
 * **2.3.2** System shall use queue system to reduce response time.
 * **2.3.3** System should cache the commonly used contents to reduce response time.
-* **2.3.4** Native Android app and web app should run smoothly and use low system resources. //CHECK IT
+* **2.3.4** Native Android app and web app should run smoothly and use low system resources.
 </details>
 
 <details>
