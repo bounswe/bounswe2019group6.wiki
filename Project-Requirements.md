@@ -79,23 +79,27 @@ funds, bonds, and cryptocurrencies.
 <summary>
 <strong>1.2 System Requirements</strong></summary>
 
-* **1.2.1. Events**
-    * 1.2.1.1 System shall provide an "Events" section in which there are economic events, articles, news that is fetched from a third-party source.
-    * 1.2.1.2. System shall assign different significance levels for economic events.
-    * 1.2.1.3. Events shall be updated daily.
-* **1.2.2. Search**
-    * 1.2.2.1. System shall support searching for users and trading equipment.
-    * 1.2.2.2. System shall support different type of searching criteria.
-    * 1.2.2.3. System shall support semantic search based on the context of information.
-    * 1.2.2.4. System shall support location-based search (be able to filter users based on city or district).
-    * 1.2.2.5. System shall support filtering events depend on their significance.
-* **1.2.3. Notification & Recommendation**
-    * 1.2.3.1. System shall notify users in accordance with their alerts
-    * 1.2.3.2. System shall recommend articles, trading equipment, commodities for the users based on their history in the system.
-* **1.2.4. Trading**
-    * 1.2.4.1. System shall provide a "Trading" section where Trader users can buy/sell commodities, trading equipment.
-    * 1.2.4.2. System shall automatically detects when a trader make a transaction and update his/her portfolio.
-    * 1.2.4.3. System shall highlight the commodities that are trend or the user may be interested in based on his/her history.
+* **1.2.1. Homepage**
+    * 1.2.1.1. System shall provides a homepage for each user according to user interests.
+    * 1.2.1.2. System shall provides a homepage that enables registered users to see economic events, news and trading commodities that user is interested in.
+    * 1.2.1.3. System shall provide a navigation bar in order to enable users to switch to their profile section, articles section etc.
+* **1.2.2. Events**
+    * 1.2.2.1 System shall provide an "Events" section in which there are economic events, articles, news that is fetched from a third-party source.
+    * 1.2.2.2. System shall assign different significance levels for economic events.
+    * 1.2.2.3. Events shall be updated daily.
+* **1.2.3. Search**
+    * 1.2.3.1. System shall support searching for users and trading equipment.
+    * 1.2.3.2. System shall support different type of searching criteria.
+    * 1.2.3.3. System shall support semantic search based on the context of information.
+    * 1.2.3.4. System shall support location-based search (be able to filter users based on city or district).
+    * 1.2.3.5. System shall support filtering events depend on their significance.
+* **1.2.4. Notification & Recommendation**
+    * 1.2.4.1. System shall notify users in accordance with their alerts
+    * 1.2.4.2. System shall recommend articles, trading equipment, commodities for the users based on their history in the system.
+* **1.2.5. Trading**
+    * 1.2.5.1. System shall provide a "Trading" section where Trader users can buy/sell commodities, trading equipment.
+    * 1.2.5.2. System shall automatically detects when a trader make a transaction and update his/her portfolio.
+    * 1.2.5.3. System shall highlight the commodities that are trend or the user may be interested in based on his/her history.
 </details>
 
 
