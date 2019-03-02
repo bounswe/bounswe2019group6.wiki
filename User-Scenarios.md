@@ -1,26 +1,3 @@
-# User Name - User Feature
-
-Insert photo here
-
-## Persona
-
-* Name
-* Age
-* etc..
-
-## Goals
-
-* 
-
-## User Story
-
-* A story about why this user is using our system. (From his own words)
-
-## Acceptance Criteria
-
-* What user do in the system step-by-step. (By referring from requirements)
-
-
 # Claire Helfer - Trader User
 
 ![](https://qph.fs.quoracdn.net/main-qimg-ab205c0427d49f8fd0772f1f418f3588)
