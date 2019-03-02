@@ -38,9 +38,9 @@
 
   **A10:** In this context, "chasing" is used to explain the request that one user should set an alarm to a specific event, thus at the desired time, user should get a notification via e-mail or screen notification.
 
-* **Q11:** In event section, can user search for multiple key words?
+* **Q11:** What is the necessary information for creating a user?
 
-  **A11:** Yes, user can select time or country filters to get more accurate results regarding to its wish. Unlike keywords, user may select countries to see their economic events at that time.
+  **A11:** TC NO and IBAN is required.
 
 * **Q12:** Can an event affect a country?
 
@@ -82,14 +82,10 @@
 
   **A21:** No, they can't clear transaction history.
 
-* **Q22:** What is the necessary information for creating a user?
+* **Q22:** Should the system support Turkish characters?
 
-  **A22:** TC NO and IBAN is required.
+  **A22:** Yes, it should support Turkish characters.
 
-* **Q23:** Should the system support Turkish characters?
+* **Q23:** How will we reach events? Who decides an event’s significance level?
 
-  **A23:** Yes, it should support Turkish characters.
-
-* **Q24:** How will we reach events? Who decides an event’s significance level?
-
-  **A24:** Events are sent to our program by a third party application that provides economic events to our application. Third party application decides the significance level of events.
+  **A23:** Events are sent to our program by a third party application that provides economic events to our application. Third party application decides the significance level of events.
