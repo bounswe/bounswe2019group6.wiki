@@ -6,9 +6,9 @@
 
   **A2:** This is a design choice.
 
-* **Q3:** Is equipment a real life medium, or just created for this project? 
+* **Q3:** Is this application real or fantasy?
 
-  **A3:** Real life currencies, bonds, stocks ...
+  **A3:** It is fantasy, not real.
 
 * **Q4:** What do you mean with similar portfolios? How do we decide whether 2 portfolios are similar? 
 
