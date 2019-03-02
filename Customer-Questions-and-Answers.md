@@ -85,3 +85,7 @@
 * **Q22:** How will we reach events? Who decides an event’s significance level?
 
   **A22:** Events are sent to our program by a third party application that provides economic events to our application. Third party application decides the significance level of events.
+
+* **Q22:** What is commodity exactly?
+
+  **A22:** It is general term for economic terms like  curency etc.
