@@ -19,7 +19,7 @@
 * Then he decides to write an article about investing in Etherium as a gift to his 10K+ followers.   
  
 ![NewArticlePage](https://user-images.githubusercontent.com/44522401/53682181-26b3ec80-3d04-11e9-996d-6149f68d8cf7.png)
-* After a short time he publishes his article, thousands of feedbacks are made.   
+* After a short time he publishes his article, thousands of feedbacks are given.   
 
 ![SpecificArticlePage](https://user-images.githubusercontent.com/44522401/53682182-26b3ec80-3d04-11e9-9eb0-5849581a9ffb.png)
 
