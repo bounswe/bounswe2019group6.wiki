@@ -81,3 +81,15 @@
 * **Q21:** Can users clear theit transaction history? 
 
   **A21:** No, they can't clear transaction history.
+
+* **Q22:** What is the necessary information for creating a user?
+
+  **A22:** TC NO and IBAN is required.
+
+* **Q22:** Should the system support Turkish characters?
+
+  **A22:** Yes, it should support Turkish characters.
+
+* **Q22:** Can a user annotate text and image?
+
+  **A22:** Yes, a user can annotate text and image.
