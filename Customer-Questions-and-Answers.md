@@ -62,13 +62,13 @@
 
   **A16:** This is a design choice.
 
-* **Q17:** What’s the regulation in these instructions? “make a buy order at a specific rate” “set stop/loss limits” Is it an automated script that prevents a trader to lose more than their specific rate of loss? 
+* **Q17:** Should the system support Turkish characters?
 
-  **A17:** Trader user may create an automated request that buys or sells a medium when the parity ratio is higher or lower a specific parity ratio that user decides. At that time, system makes a transaction and the income of that transaction should be deposit on user's bank account.
+  **A17:** Yes, it should support Turkish characters.
 
-* **Q18:** What’s the dynamic behind following system? 
+* **Q18:** How does following system work? 
 
-  **A18:** Following system includes that one user should send a follow request to another and will be able to see other person's profile if and only if other user accepts that request. Vice versa is the same.
+  **A18:** Following system includes that one user should send a follow request to another and will be able to see other person's profile if and only if other user accepts that request.
 
 * **Q19:** How do we determine prediction success rate? 
 
@@ -82,10 +82,6 @@
 
   **A21:** No, they can't clear transaction history.
 
-* **Q22:** Should the system support Turkish characters?
+* **Q22:** How will we reach events? Who decides an event’s significance level?
 
-  **A22:** Yes, it should support Turkish characters.
-
-* **Q23:** How will we reach events? Who decides an event’s significance level?
-
-  **A23:** Events are sent to our program by a third party application that provides economic events to our application. Third party application decides the significance level of events.
+  **A22:** Events are sent to our program by a third party application that provides economic events to our application. Third party application decides the significance level of events.
