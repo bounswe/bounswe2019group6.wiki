@@ -17,6 +17,7 @@
 2. [Project Requirements](https://github.com/bounswe/bounswe2019group6/wiki/Project-Requirements)
 3. [User Scenarios](https://github.com/bounswe/bounswe2019group6/wiki/User-Scenarios)
 4. [Mockups](https://github.com/bounswe/bounswe2019group6/wiki/Mockups)
+5. [Customer Q/A](https://github.com/bounswe/bounswe2019group6/wiki/Customer-Questions-and-Answers)
 
 ### 📆 Meeting Notes
 
