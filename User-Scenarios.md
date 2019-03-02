@@ -57,7 +57,7 @@
 
 ## User Story
 
-* Satoshi is a member of the Trader Platform for a long time. The last time he checks his profile, he sees that his success rate hit to 75% and got 10k+ follower. He decides to crown that success with a new well-examined guess as a gift to his followers. He checks the latest news from the portal and sees that ÇiftlikBank started to use ETH for transactions. Based on it Satoshi posts an advanced analysis about the weekly trend of ETH (Etherium) 
+* Satoshi is a member of the Trader Platform for a long time. The last time he checks his profile **from his personal computer**, he sees that his **success rate** hit to 75% and got 10k+ **follower**. He decides to crown that success with a new well-examined guess as a gift to his followers. He checks the latest news from the portal and sees that ÇiftlikBank started to use ETH for transactions. Based on it Satoshi **posts an advanced analysis** about the weekly trend of ETH (Etherium) 
 
 
 
