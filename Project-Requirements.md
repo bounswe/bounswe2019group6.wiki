@@ -100,6 +100,9 @@ funds, bonds, and cryptocurrencies.
     * 1.2.5.1. System shall provide a "Trading" section where Trader users can buy/sell commodities, trading equipment.
     * 1.2.5.2. System shall automatically detects when a trader make a transaction and update his/her portfolio.
     * 1.2.5.3. System shall highlight the commodities that are trend or the user may be interested in based on his/her history.
+* **1.2.6. Money Transaction**
+    * 1.2.6.1. System shall provide a simple, seamless and secure way for money transaction for trader users.
+    * 1.2.6.2. System should cooperate with 3rd party applications for money transaction and mobile payments.
 </details>
 
 
