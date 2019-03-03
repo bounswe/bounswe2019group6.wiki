@@ -76,7 +76,7 @@
 
 # Huseyin Gozukara - Guest
 
-Insert photo here
+<img src="https://serving.photos.photobox.com/92602309cf3cac8e780aad7e26c0d87e175943876367b7d139fc82df32ec6b085a062435.jpg" width="500" height="500">
 
 ## Persona
 
