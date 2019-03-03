@@ -46,11 +46,6 @@ img here
 
 ## Flow
 
-![3]
-![2]
-![1]
-
-
 * Guest enters for the first time to the system. Then he searches for the currency and views the price of them.
 
 ![ExplorePage(commodities)](https://user-images.githubusercontent.com/16756389/53700762-dd989100-3e06-11e9-83b9-ef9fe5104f1a.jpg)
