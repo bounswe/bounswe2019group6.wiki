@@ -17,7 +17,7 @@ img here
 
 # User Story 2
 
-> Basic user Satoshi Shelby celebrates his 10K+ followers with an advanced analysis article upon the last weeks favourite currency Etherium.
+> **Basic user** Satoshi Shelby celebrates his 10K+ followers with an advanced analysis article upon the last weeks favourite currency Etherium.
 
 ## Flow
 
@@ -42,7 +42,7 @@ img here
 
 # User Story 3
 
-> Guest user Huseyin Gozukara uses the system to get a general idea about the commodities on the market, and decides which one he will make an investment
+> **Guest user** Huseyin Gozukara uses the system to get a general idea about the commodities on the market, and decides which one he will make an investment
 
 ## Flow
 
