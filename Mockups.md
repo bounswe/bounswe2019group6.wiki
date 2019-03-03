@@ -46,12 +46,17 @@ img here
 
 ## Flow
 
+![3]
+![2]
+![1]
+
+
 * Guest enters for the first time to the system. Then he searches for the currency and views the price of them.
 
-![ExplorePage(commodities)](https://user-images.githubusercontent.com/16756389/53687031-4d901400-3d40-11e9-8a5a-7e375aad0b71.png) 
+![ExplorePage(commodities)](https://user-images.githubusercontent.com/16756389/53700762-dd989100-3e06-11e9-83b9-ef9fe5104f1a.jpg)
 * Guest also browses some articles and reads the comment of those to get an idea about the things that he can invest
 
-![ExplorePage(articles)](https://user-images.githubusercontent.com/16756389/53687033-51bc3180-3d40-11e9-9858-ca03153fbf6e.png)
+![ExplorePage(articles)](https://user-images.githubusercontent.com/16756389/53700764-de312780-3e06-11e9-9066-b2996b7c9db5.jpg)
 * Guest decides to signed in and enters his personal information in order to utilize his money and make a profit
 
-![Sign-upPage](https://user-images.githubusercontent.com/16756389/53687066-d4dd8780-3d40-11e9-9b98-925cdf0e1d4c.png)
+![Sign-upPage](https://user-images.githubusercontent.com/16756389/53700763-de312780-3e06-11e9-9a23-5ca9e599dd77.jpg)
