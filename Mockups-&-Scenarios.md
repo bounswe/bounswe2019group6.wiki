@@ -1,4 +1,4 @@
-# User Story 1
+# User Story 2
 
 > **Basic user** Satoshi Shelby celebrates his 10K+ followers with an advanced analysis article upon the last weeks favourite currency Etherium.
 
@@ -23,7 +23,7 @@
 
 ![SpecificArticlePage](https://user-images.githubusercontent.com/44522401/53682182-26b3ec80-3d04-11e9-9eb0-5849581a9ffb.png)
 
-# User Story 2
+# User Story 3
 
 > **Guest user** Huseyin Gozukara uses the system to get a general idea about the commodities on the market, and decides which one he will make an investment
 
