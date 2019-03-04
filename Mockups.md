@@ -1,22 +1,5 @@
 # User Story 1
 
-> Trader User Lorem Ipsum
-
-## Flow
-
-* Step1    
-img here   
-* Step2   
-img here  
-* Step3   
-img here  
-* Step4   
-img here  
-* Step5   
-img here  
-
-# User Story 2
-
 > **Basic user** Satoshi Shelby celebrates his 10K+ followers with an advanced analysis article upon the last weeks favourite currency Etherium.
 
 ## Flow
@@ -40,7 +23,7 @@ img here
 
 ![SpecificArticlePage](https://user-images.githubusercontent.com/44522401/53682182-26b3ec80-3d04-11e9-9eb0-5849581a9ffb.png)
 
-# User Story 3
+# User Story 2
 
 > **Guest user** Huseyin Gozukara uses the system to get a general idea about the commodities on the market, and decides which one he will make an investment
 
