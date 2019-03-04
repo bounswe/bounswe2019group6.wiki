@@ -15,8 +15,8 @@
 
 1. [Project Description](https://github.com/bounswe/bounswe2019group6/blob/master/resources/project-description-Spring20182019_TradersPlatform.pdf)
 2. [Project Requirements](https://github.com/bounswe/bounswe2019group6/wiki/Project-Requirements)
-3. [User Scenarios](https://github.com/bounswe/bounswe2019group6/wiki/User-Scenarios)
-4. [Mockups](https://github.com/bounswe/bounswe2019group6/wiki/Mockups)
+3. [User Stories](https://github.com/bounswe/bounswe2019group6/wiki/User-Scenarios)
+4. [Mockups & Scenarios](https://github.com/bounswe/bounswe2019group6/wiki/Mockups)
 5. [Customer Q/A](https://github.com/bounswe/bounswe2019group6/wiki/Customer-Questions-and-Answers)
 
 ### 📆 Meeting Notes
