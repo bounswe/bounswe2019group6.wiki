@@ -48,10 +48,10 @@ img here
 
 * Guest enters for the first time to the system. Then he searches for the currency and views the price of them.
 
-![ExplorePage(commodities)](https://user-images.githubusercontent.com/16756389/53700762-dd989100-3e06-11e9-83b9-ef9fe5104f1a.jpg)
+![ExplorePage(commodities)](https://user-images.githubusercontent.com/16756389/53712509-393f3a80-3e58-11e9-982a-ebd6e5d8aa20.png)
 * Guest also browses some articles and reads the comment of those to get an idea about the things that he can invest
 
-![ExplorePage(articles)](https://user-images.githubusercontent.com/16756389/53700764-de312780-3e06-11e9-9066-b2996b7c9db5.jpg)
+![ExplorePage(articles)](https://user-images.githubusercontent.com/16756389/53712510-393f3a80-3e58-11e9-895d-9ff78b31696e.png)
 * Guest decides to signed in and enters his personal information in order to utilize his money and make a profit
 
-![Sign-upPage](https://user-images.githubusercontent.com/16756389/53700763-de312780-3e06-11e9-9a23-5ca9e599dd77.jpg)
+![Sign-upPage](https://user-images.githubusercontent.com/16756389/53712511-39d7d100-3e58-11e9-9cc7-67fa23fc372c.png)
