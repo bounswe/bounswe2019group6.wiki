@@ -23,17 +23,17 @@
 
 ## Acceptance Criteria
 
-1. Claire is able to login by providing her username and password. (1.1.2.2)
-2. Claire is able to make her profile private. (1.1.6.1)
-3. System enables Claire to follow different economic events, articles and news. (1.2.1.1)
-4. System shall assign different significance levels for economic events. (1.2.1.2)
-5. System enables Claire to search users by tags. (1.2.2.1)
-6. System enables Claire to filter search results according to their location. (1.2.2.4)
-7. Claire is able to follow other residents in the apartment. (1.1.3.1)
-8. Claire is able not to let anyone follow her profile. (1.1.3.3)
-9. Claire shall provide an IBAN number to the system. (1.1.2.6)
-10. Claire is able to create a buy order for a trading equipment for a specified rate in _my investments page_. (1.1.7.4)
-11. Claire is able to set stop/loss limits on trading equipment in _my investments page_. (1.1.7.5)
+* Claire is able to login by providing her username and password. (1.1.2.2)
+* Claire is able to make her profile private. (1.1.6.1)
+* System enables Claire to follow different economic events, articles and news. (1.2.1.1)
+* System shall assign different significance levels for economic events. (1.2.1.2)
+* System enables Claire to search users by tags. (1.2.2.1)
+* System enables Claire to filter search results according to their location. (1.2.2.4)
+* Claire is able to follow other residents in the apartment. (1.1.3.1)
+* Claire is able not to let anyone follow her profile. (1.1.3.3)
+* Claire shall provide an IBAN number to the system. (1.1.2.6)
+* Claire is able to create a buy order for a trading equipment for a specified rate in _my investments page_. (1.1.7.4)
+* Claire is able to set stop/loss limits on trading equipment in _my investments page_. (1.1.7.5)
 
 # Satoshi Shelby - Basic User (so called "basic")
 
