@@ -153,17 +153,3 @@ funds, bonds, and cryptocurrencies.
 * **2.5.7** System shall encrypt every connection and data transfer by using latest version of TSL encryption.
 * **2.5.8** The deployment server must be secured from any possible attack types, such as open port issues.
 </details>
-
-## Questions
-* What is the content of commodities?
-* How shall the system make prediction?
-* What is the requirements for being trader? 
-* Is the project a real application that you can trade in real or just a fantasy world?
-* How can a requirement can be classified as user or system requirements
-* Is there any standard criteria search for or should we support different search? Like did you mean 
-* What are the trading equipment functionalities?
-* What is a portfolio?
-* What is the content of economic events and who prioritize them according to their significance?
-* Should there be any requirement that he followed user should accept the follow request 
-* Is recommendation system is obligatory or just an asset?
-* Should the system send notifications about different situations?
