@@ -36,13 +36,13 @@
 -------
 | #     | Assignee  | Action   | Deadline  |
 | :---: | :---:    | :---:    | :---:     |
-| 1     | Deniz Baran Korkmaz | Create & Design the class diagrams. | 11.03.2019 - 25.59 |
-| 2     | Irmak Guzey | Create & Design the class diagrams. | 11.03.2019 - 25.59 |
-| 3     | Burak Yuksel | Create & Design the class diagrams. | 11.03.2019 - 25.59 |
-| 4     | Fatih Mustafa Kurt | Create & Design the class diagrams. | 11.03.2019 - 25.59 |
-| 5     | Burak Ikan Yildiz | Create & Design the use-case diagrams. | 16.03.2019 - 25.59 |
-| 6     | Baris Ege Sevgili | Create & Design the use-case diagrams. | 16.03.2019 - 25.59 |
-| 7     | Furkan Nane | Create & Design the use-case diagrams. | 16.03.2019 - 25.59 |
-| 8     | Enes Ozcan | Create & Design the sequence diagrams. | 16.03.2019 - 25.59 |
-| 9     | Sadullah Gultekin | Create & Design the sequence diagrams. | 16.03.2019 - 25.59 |
-| 10     | Eray Sezgin | Create & Design the sequence diagrams. | 16.03.2019 - 25.59 |
+| 1     | Deniz Baran Korkmaz | Create & Design the class diagrams. | 11.03.2019 - 23.59 |
+| 2     | Irmak Guzey | Create & Design the class diagrams. | 11.03.2019 - 23.59 |
+| 3     | Burak Yuksel | Create & Design the class diagrams. | 11.03.2019 - 23.59 |
+| 4     | Fatih Mustafa Kurt | Create & Design the class diagrams. | 11.03.2019 - 23.59 |
+| 5     | Burak Ikan Yildiz | Create & Design the use-case diagrams. | 16.03.2019 - 23.59 |
+| 6     | Baris Ege Sevgili | Create & Design the use-case diagrams. | 16.03.2019 - 23.59 |
+| 7     | Furkan Nane | Create & Design the use-case diagrams. | 16.03.2019 - 23.59 |
+| 8     | Enes Ozcan | Create & Design the sequence diagrams. | 16.03.2019 - 23.59 |
+| 9     | Sadullah Gultekin | Create & Design the sequence diagrams. | 16.03.2019 - 23.59 |
+| 10     | Eray Sezgin | Create & Design the sequence diagrams. | 16.03.2019 - 23.59 |
