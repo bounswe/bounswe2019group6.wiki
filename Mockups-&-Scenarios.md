@@ -1,3 +1,26 @@
+# User Story 1
+
+> **Trader user** Claire Helfer does her regular visits to her neighbor's public profile page and ensures that her portfolio complies with his neighbors'.
+
+## Flow
+
+* She runs the app logs in entering her username and password.
+
+![Login Page](https://user-images.githubusercontent.com/15183812/53945613-0b195f00-40d3-11e9-85fb-20b1cd939c73.png)
+
+* After logging in she sees the eplore page where she can make a search. She wants to search for her neighbor Bernie Madoff. As she types "be" she recieves several suggestions including her neigbor.
+
+![Explore Page](https://user-images.githubusercontent.com/15183812/53945612-0b195f00-40d3-11e9-9acf-38f5de9cb6fc.png)
+
+* She taps on his name and goes to his profile which is public. She is able to see his portfolios, articles and events.
+
+![Bernie's Profile](https://user-images.githubusercontent.com/15183812/53945611-0a80c880-40d3-11e9-927b-f68e266c31fc.png)
+
+* Then she goes back to her own profile page to review her own portfolios, profits and losses.
+
+![Profile Page](https://user-images.githubusercontent.com/15183812/53945615-0b195f00-40d3-11e9-98ca-9740c78e7222.png)
+
+
 # User Story 2
 
 > **Basic user** Satoshi Shelby celebrates his 10K+ followers with an advanced analysis article upon the last weeks favourite currency Etherium.
