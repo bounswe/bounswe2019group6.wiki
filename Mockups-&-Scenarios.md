@@ -58,6 +58,6 @@
 * Guest also browses some articles and reads the comment of those to get an idea about the things that he can invest
 
 ![ExplorePage(articles)](https://user-images.githubusercontent.com/16756389/53712510-393f3a80-3e58-11e9-895d-9ff78b31696e.png)
-* Guest decides to signed in and enters his personal information in order to utilize his money and make a profit
+* Guest decides to sign up and enters his personal information in order to utilize his money and make a profit
 
 ![Sign-upPage](https://user-images.githubusercontent.com/16756389/53712511-39d7d100-3e58-11e9-9cc7-67fa23fc372c.png)
