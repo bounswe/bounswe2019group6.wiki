@@ -8,7 +8,7 @@
 
 ![Login Page](https://user-images.githubusercontent.com/15183812/53945613-0b195f00-40d3-11e9-85fb-20b1cd939c73.png)
 
-* After logging in she sees the eplore page where she can make a search. She wants to search for her neighbor Bernie Madoff. As she types "be" she recieves several suggestions including her neigbor.
+* After logging in she sees the explore page where she can make a search. She wants to search for her neighbor Bernie Madoff. As she types "be" she recieves several suggestions including her neigbor.
 
 ![Explore Page](https://user-images.githubusercontent.com/15183812/53945612-0b195f00-40d3-11e9-9acf-38f5de9cb6fc.png)
 
