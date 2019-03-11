@@ -42,6 +42,8 @@
 
   **A11:** TC NO and IBAN is required.
 
+  **Correction:** During the lecture, the question is clarified by the customer once again. Only the trader users must enter their Turkish Identity Numbers and IBANs.
+
 * **Q12:** Can an event affect a country?
 
   **A12:** No, a country cannot be affected by an event.
