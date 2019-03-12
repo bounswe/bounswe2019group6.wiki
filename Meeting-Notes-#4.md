@@ -29,7 +29,7 @@
 2. We talked about the best way to manage these two week's assignment. We decided on what our classes will be. What we need as classes.
 3. We decided to do the class diagrams for this week. And use-case diagrams and schema diagrams will be done the next week.
 4. Burak Yuksel, Deniz Baran Korkmaz, Irmak Guzey and Mustafa Kurt will make the class diagrams.
-5. Enes Ozcan, Eraz Sezgin and Sadullah Gultekin will make and design the sequence diagrams. 
+5. Enes Ozcan, Eray Sezgin and Sadullah Gultekin will make and design the sequence diagrams. 
 6. Burak Ikan Yildiz, Baris Ege Sevgili and Furkan Nane will make and design the use-case diagrams.
 
 ### Actions
