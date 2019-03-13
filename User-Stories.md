@@ -50,6 +50,12 @@
 * He believes he deserve more than his current position in the company
 * Lives penuriously, under the pressure of his wife about not to trade cryptocurrencies (She thinks its a ponzi scheme)
 
+## Preconditions
+* Satoshy is an old member of the platform.
+* He has many followers, and he has been following many people for the time being.
+* He has a portfolio beforehand.
+* Since he is a basic user, he can read and write articles. He is able to view the price of a trading equipment and read/write user comments about trading equipment, make prediction about them.
+
 ## Goals
 
 * Needs to follow the trends
