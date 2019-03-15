@@ -8,17 +8,24 @@
 
 ![Login Page](https://user-images.githubusercontent.com/15183812/54144099-15718b00-443c-11e9-9ea2-99e888351053.png)
 
-* After logging in she sees the explore page where she can make a search. She wants to search for her neighbor Bernie Madoff. As she types "be" she recieves several suggestions including her neigbor.
+* She opens her profile to review her portfolio and profits/losses from the last investment she made; buying American Dollars and Bitcoin. **CHANGE REQUIRED (Profit/Loss olsa ozellikle cok hos olur)**
+
+![Profile Page](https://user-images.githubusercontent.com/15183812/53945615-0b195f00-40d3-11e9-98ca-9740c78e7222.png)
+
+* She sees a new follow request from Effie Dillon, someone she doesn't know. And she declines the request. **CHANGE REQUIRED**
+
+* After logging in she sees the explore page where she can make a search. She wants to search for her neighbor Bernie Madoff. As she types "be" she receives several suggestions including her neighbor.
 
 ![Explore Page](https://user-images.githubusercontent.com/15183812/53945612-0b195f00-40d3-11e9-9acf-38f5de9cb6fc.png)
 
-* She taps on his name and goes to his profile which is public. She is able to see his portfolios, articles and events.
+* She taps on his name and goes to his profile which is public. She sees that he has a success rate of %86 for American Dollar and that he bought 200 dollars and he has a huge profit coming from it in his Profit/Loss page. **CHANGE REQUIRED**
 
 ![Bernie's Profile](https://user-images.githubusercontent.com/15183812/53945611-0a80c880-40d3-11e9-927b-f68e266c31fc.png)
 
-* Then she goes back to her own profile page to review her own portfolios, profits and losses.
+* Then she goes to the My Investments page. Sees her old investments. She intents to make a new buy order. **CHANGE REQUIRED**
 
-![Profile Page](https://user-images.githubusercontent.com/15183812/53945615-0b195f00-40d3-11e9-98ca-9740c78e7222.png)
+* And she makes a buy order for a 1000 dollars. **CHANGE REQUIRED**
+
 
 
 # User Story 2
