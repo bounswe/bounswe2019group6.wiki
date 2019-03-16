@@ -36,22 +36,22 @@
 
 * Already signed in user logins the system.   
 
-![WelcomePage](https://user-images.githubusercontent.com/44522401/53682177-261b5600-3d04-11e9-9fe2-4d40203f1f6a.png)
+![WelcomePage](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/mockup_story2/sign_in.png)
 * After he logs in, the system directs him to his profile page and he goes crazy about 10K+ followers.   
  
-![ProfilePage](https://user-images.githubusercontent.com/44522401/53682178-261b5600-3d04-11e9-9d67-6df21f42bf8b.png)
+![ProfilePage](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/mockup_story2/profile.png)
 * He navigates to Explore page to see what happens in stock market.   
 
-![ExplorePage](https://user-images.githubusercontent.com/44522401/53682179-261b5600-3d04-11e9-81da-f97101f04fc7.png)
+![ExplorePage](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/mockup_story2/explore.png)
 * The news about Etherium catches his fancy and he starts reading more about that.   
 
-![NewsPage](https://user-images.githubusercontent.com/44522401/53682180-261b5600-3d04-11e9-85ad-7a3a4cf17959.png)
+![NewsPage](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/mockup_story2/read_news.png)
 * Then he decides to write an article about investing in Etherium as a gift to his 10K+ followers.   
  
-![NewArticlePage](https://user-images.githubusercontent.com/44522401/53682181-26b3ec80-3d04-11e9-996d-6149f68d8cf7.png)
+![NewArticlePage](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/mockup_story2/add_article.png)
 * After a short time he publishes his article, thousands of feedbacks are given.   
 
-![SpecificArticlePage](https://user-images.githubusercontent.com/44522401/53682182-26b3ec80-3d04-11e9-9eb0-5849581a9ffb.png)
+![SpecificArticlePage](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/mockup_story2/view_article.png)
 
 # User Story 3
 
