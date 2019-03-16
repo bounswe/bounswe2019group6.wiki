@@ -48,9 +48,9 @@ funds, bonds, and cryptocurrencies.
     * 1.1.4.4. Users shall be able to add/delete new trading equipment to his/her portfolio.
 * **1.1.5. Trading Equipment System**
     * 1.1.5.1. Users shall be able to read/rate other users' articles, comments about trading equipment.
-    * 1.1.5.2. Users shall be able to write new articles, comments and make prediction about trading equipment.
+    * 1.1.5.2. Users shall be able to write new articles and comments, to make a prediction about any trading equipment, and to view daily prediction rate of trading equipments.
     * 1.1.5.3. Users shall be able to edit/delete his/her articles comments.
-    * 1.1.5.4. Trader users shall be able to trade trading equipment, commodity.
+    * 1.1.5.4. Trader users shall be able to trade trading equipment.
     * 1.1.5.5. Trader users shall be able to set stop/loss limits.
 * **1.1.6. Profile Page**
     * 1.1.6.1. Users shall be able to make their profile public or private.
