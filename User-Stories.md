@@ -51,7 +51,7 @@
 * Lives penuriously, under the pressure of his wife about not to trade cryptocurrencies (She thinks its a ponzi scheme)
 
 ## Preconditions
-* Satoshy is an old member of the platform.
+* Satoshi is an old member of the platform.
 * He has many followers, and he has been following many people for the time being.
 * He has a portfolio beforehand.
 * Since he is a basic user, he can read and write articles. He is able to view the price of a trading equipment and read/write user comments about trading equipment, make prediction about them.
@@ -93,6 +93,10 @@
 * Indecisive, hesitant
 * Interested in popular events in technology and economy
 
+## Preconditions
+
+* Huseyin is not registered to the system currently
+
 ## Goals
 
 * Wants to get into the cryptocurrency market
@@ -100,7 +104,7 @@
 
 ## User Story
 
-* Huseyin heard about the cryptocurrency market, which is quickly popularizing by day-to-day fluctuations. He saved some money by working a part-time job and he wants to get into the market with a part of his money. However, he cannot decide on when and which currency he should buy. Therefore, he inspects the price charts, reads the comments about different coins on the web everyday. After many days of observation, he decides to create an account in a website that he can buy/sell cryptocurrencies.
+* Huseyin heard about the cryptocurrency market, which is quickly popularizing by day-to-day fluctuations. He saved some money by working a part-time job and he wants to get into the market with a part of his money. However, he cannot decide on when and which currency he should buy. Therefore, he inspects the price charts, reads the comments about different coins on the web everyday. After many days of observation, he decides to create an account in a website that he can buy/sell cryptocurrencies. After creating a trader account by providing and logging in, he sees that %72 of the predictions about Ethereum's daily price are downward. He thinks he should create a 38ETH buy order at rate 131 ETH/USD rather than buying immediately.  
 
 ## Acceptance Criteria
 
@@ -108,3 +112,6 @@
 * Guest is able to view the price of the trading equipment. (1.1.1.1)
 * Guest is able to browse articles and read comments about trading equipments. (1.1.1.2) 
 * Guest is able to register to the system by providing username, e-mail, password, and location using Google Maps. (1.1.2.1)
+* A user who want to be trader user shall provide their IBAN number. (1.1.2.6)
+* A user is able to view the daily prediction rate of a trading equipment. (1.1.5.2)
+* A trader user is able to create a buy order for a trading equipment for a specified rate. (1.1.7.4)
