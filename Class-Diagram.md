@@ -1,0 +1,1 @@
+![Class Diagram](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/2019group6ClassDiagram.png)
