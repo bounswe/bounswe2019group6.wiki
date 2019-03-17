@@ -17,9 +17,10 @@
 2. [Project Requirements](https://github.com/bounswe/bounswe2019group6/wiki/Project-Requirements)
 3. [User Stories](https://github.com/bounswe/bounswe2019group6/wiki/User-Stories)
 4. [Mockups & Scenarios](https://github.com/bounswe/bounswe2019group6/wiki/Mockups-&-Scenarios)
-5. [Sequence Diagrams](https://github.com/bounswe/bounswe2019group6/wiki/Sequence-Diagrams)
-6. [Use-Case Diagram](https://github.com/bounswe/bounswe2019group6/wiki/Use-Case-Diagram)
-7. [Customer Q/A](https://github.com/bounswe/bounswe2019group6/wiki/Customer-Questions-and-Answers)
+5. [Use-Case Diagram](https://github.com/bounswe/bounswe2019group6/wiki/Use-Case-Diagram)
+6. [Class Diagram](https://github.com/bounswe/bounswe2019group6/wiki/Class-Diagram)
+7. [Sequence Diagrams](https://github.com/bounswe/bounswe2019group6/wiki/Sequence-Diagrams)
+8. [Customer Q/A](https://github.com/bounswe/bounswe2019group6/wiki/Customer-Questions-and-Answers)
 
 ### 📆 Meeting Notes
 
