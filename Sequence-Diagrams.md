@@ -24,7 +24,8 @@
 ![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram2/create_article.png)
 # Search with filtering
 
-![sadullah gültekin](https://github.com/bounswe/bounswe2019group6/files/2975757/filter.search.pdf)
+![]
+(https://user-images.githubusercontent.com/16756389/54498490-46106380-4919-11e9-9cea-4e9cd2be86a2.png)
 # Make investment
 
 ![sadullah gültekin](image)
