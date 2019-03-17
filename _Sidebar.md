@@ -13,14 +13,15 @@
 
 ### 💻 Project
 
-1. [Project Description](https://github.com/bounswe/bounswe2019group6/blob/master/resources/project-description-Spring20182019_TradersPlatform.pdf)
-2. [Project Requirements](https://github.com/bounswe/bounswe2019group6/wiki/Project-Requirements)
-3. [User Stories](https://github.com/bounswe/bounswe2019group6/wiki/User-Stories)
-4. [Mockups & Scenarios](https://github.com/bounswe/bounswe2019group6/wiki/Mockups-&-Scenarios)
-5. [Use-Case Diagram](https://github.com/bounswe/bounswe2019group6/wiki/Use-Case-Diagram)
-6. [Class Diagram](https://github.com/bounswe/bounswe2019group6/wiki/Class-Diagram)
-7. [Sequence Diagrams](https://github.com/bounswe/bounswe2019group6/wiki/Sequence-Diagrams)
-8. [Customer Q/A](https://github.com/bounswe/bounswe2019group6/wiki/Customer-Questions-and-Answers)
+* [Project Description](https://github.com/bounswe/bounswe2019group6/blob/master/resources/project-description-Spring20182019_TradersPlatform.pdf)
+* [Project Requirements](https://github.com/bounswe/bounswe2019group6/wiki/Project-Requirements)
+* [User Stories](https://github.com/bounswe/bounswe2019group6/wiki/User-Stories)
+* [Mockups & Scenarios](https://github.com/bounswe/bounswe2019group6/wiki/Mockups-&-Scenarios)
+* **Diagrams**
+    * [Use-Case Diagram](https://github.com/bounswe/bounswe2019group6/wiki/Use-Case-Diagram)
+    * [Class Diagram](https://github.com/bounswe/bounswe2019group6/wiki/Class-Diagram)
+    * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group6/wiki/Sequence-Diagrams)
+* [Customer Q/A](https://github.com/bounswe/bounswe2019group6/wiki/Customer-Questions-and-Answers)
 
 ### 📆 Meeting Notes
 
