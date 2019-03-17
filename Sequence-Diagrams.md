@@ -22,15 +22,15 @@
 # Create New Article
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram2/create_article.png)
-# insert-header
+# Search with filtering
 
 ![sadullah gültekin](image)
-# insert-header
+# Make investment
 
 ![sadullah gültekin](image)
-# insert-header
+# Portfolio creation & editing
 
 ![sadullah gültekin](image)
-# insert-header
+# Chase events
 
 ![sadullah gültekin](image)
