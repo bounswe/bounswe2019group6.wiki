@@ -61,10 +61,13 @@
 
 * Guest enters for the first time to the system. Then he searches for the currency and views the price of them.
 
-![ExplorePage(commodities)](https://user-images.githubusercontent.com/16756389/53712509-393f3a80-3e58-11e9-982a-ebd6e5d8aa20.png)
+![ExplorePage(commodities)](https://user-images.githubusercontent.com/16756389/54497487-30e10800-490c-11e9-9601-67d1ad27a0f7.png)
 * Guest also browses some articles and reads the comment of those to get an idea about the things that he can invest
 
-![ExplorePage(articles)](https://user-images.githubusercontent.com/16756389/53712510-393f3a80-3e58-11e9-895d-9ff78b31696e.png)
+![ExplorePage(articles)](https://user-images.githubusercontent.com/16756389/54497484-2fafdb00-490c-11e9-9a38-be277d01cc77.png)
 * Guest decides to sign up and enters his personal information in order to utilize his money and make a profit
 
-![Sign-upPage](https://user-images.githubusercontent.com/16756389/53712511-39d7d100-3e58-11e9-9cc7-67fa23fc372c.png)
+![Sign-upPage](https://user-images.githubusercontent.com/16756389/54497485-30487180-490c-11e9-930f-d37121020fe5.png)
+* The user sees that %72 of the predictions about Ethereum's daily price are downward. Then creates a 38ETH buy order at rate 131 ETH/USD
+
+![CreateBuyOrder](https://user-images.githubusercontent.com/16756389/54497486-30487180-490c-11e9-9732-e392c84e0f1b.png)
