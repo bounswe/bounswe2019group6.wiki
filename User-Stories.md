@@ -12,6 +12,14 @@
 * Lives alone in a basement of a very luxurious apartment
 * She is not happy with the way she lives and her job
 
+## Preconditions
+* Claire is an old member of the platform. She has registered almost a year ago. 
+* She has already Profit/Loss and Portfolio page.
+* She has made lots of investments over the last year. 
+* She has lots of people whom she is following. 
+* She has given her IBAN number to the system. 
+* She is also following lots of events with different significance level and authors in the system.
+
 ## Goals
 
 * Wants to get rich 
