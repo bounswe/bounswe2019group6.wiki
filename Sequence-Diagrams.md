@@ -25,10 +25,10 @@
 # Search with filtering
 
 ![]
-(https://user-images.githubusercontent.com/16756389/54498490-46106380-4919-11e9-9cea-4e9cd2be86a2.png)
+(https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram3/make_filtered_search.png)
 # Make investment
 
-![sadullah gültekin](image)
+![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram3/make_investment.png)
 # Portfolio creation & editing
 
 ![sadullah gültekin](image)
