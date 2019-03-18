@@ -28,9 +28,9 @@
 # Search with filter
 
 ![](https://github.com/bounswe/bounswe2019group6/blob/master/resources/media/sequence_diagram3/make_filtered_search.png?raw=true)
-# Portfolio creation & editing
-
-![sadullah gültekin](image)
 # Chase events
+
+![sadullah gültekin](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram3/follow_event.png)
+# Portfolio creation & editing
 
 ![sadullah gültekin](image)
