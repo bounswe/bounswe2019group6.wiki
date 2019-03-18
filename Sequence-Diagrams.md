@@ -1,15 +1,3 @@
-# insert-header
-![eray sezgin](image)
-# insert-header
-
-![eray sezgin](image)
-# insert-header
-
-![eray sezgin](image)
-# insert-header
-
-![eray sezgin](image)
-
 # See Profile / Follow User
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram2/follow_user.png)
@@ -31,6 +19,3 @@
 # Chase events
 
 ![sadullah gültekin](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram3/follow_event.png)
-# Portfolio creation & editing
-
-![sadullah gültekin](image)
