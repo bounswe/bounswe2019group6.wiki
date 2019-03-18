@@ -22,13 +22,12 @@
 # Create New Article
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram2/create_article.png)
-# Search with filtering
-
-![]
-(https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram3/make_filtered_search.png)
 # Make investment
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram3/make_investment.png)
+# Search with filter
+
+![](https://github.com/bounswe/bounswe2019group6/blob/master/resources/media/sequence_diagram3/make_filtered_search.png?raw=true)
 # Portfolio creation & editing
 
 ![sadullah gültekin](image)
