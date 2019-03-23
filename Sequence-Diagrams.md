@@ -1,12 +1,12 @@
-# See Profile / Follow User
+# Follow User
 
-![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram2/follow_user.png)
-# Edit Profile
+![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram2/follow_request.png)
+# Edit Profile / Create Portfolio
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram2/edit_profile.png)
-# Read and Comment on Article
+# Comment on Article
 
-![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram2/comment_article.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram2/comment_on_article.png)
 # Create New Article
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram2/create_article.png)
