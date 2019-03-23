@@ -1,1 +1,1 @@
-![](https://github.com/bounswe/bounswe2019group6/files/2999216/use.case.pdf)
+![](https://github.com/bounswe/bounswe2019group6/blob/master/resources/media/use%20case.pdf)
