@@ -34,7 +34,8 @@ funds, bonds, and cryptocurrencies.
     * 1.1.2.3. Users should be able to sign up via Google account.
     * 1.1.2.4. Already signed users should be able to sign in via Google account.
     * 1.1.2.5. User shall validate account via e-mail.
-    * 1.1.2.6. The users who want to be trader user shall provide their IBAN number. 
+    * 1.1.2.6. The users who want to be trader user shall provide their IBAN number.
+    * 1.1.2.7. Users shall be able to reset his/her password if he/she forget password by clicking "Forgot your password?" button. 
 * **1.1.3. User Follow System**
     * 1.1.3.1. User shall be able to follow other users directly if the user's profile is public.
     * 1.1.3.2. User shall be able to send follow request to users that have private profile, and shall wait to request to be accepted.
