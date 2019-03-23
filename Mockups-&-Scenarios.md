@@ -22,7 +22,7 @@
 
 ![Bernie's Profile](https://user-images.githubusercontent.com/15183812/53945611-0a80c880-40d3-11e9-927b-f68e266c31fc.png)
 
-* Then she goes to the My Investments page. Sees her old investments. She intents to make a new buy order. **CHANGE REQUIRED**
+* Then she goes to the My Investments page. Sees her old investments. She intends to make a new buy order. **CHANGE REQUIRED**
 
 * And she makes a buy order for a 1000 dollars. **CHANGE REQUIRED**
 
