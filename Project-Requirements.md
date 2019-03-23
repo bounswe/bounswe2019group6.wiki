@@ -71,6 +71,9 @@ funds, bonds, and cryptocurrencies.
     * 1.1.8.1. Users shall have a profit/loss section which is private to each user. 
     * 1.1.8.2. Users shall be able to see profit/loss in terms of currency chosen by user.
     * 1.1.8.3. Users shall be able to manually enter investments to see calculated profit/loss.
+* **1.1.9. News Section**
+    * 1.1.9.1. Users shall be able to see news fetched from third party website.
+    * 1.1.10.1. Users shall be able to be redirected to third party site when click the new he would like to read in detail.
 
 </details>
 
