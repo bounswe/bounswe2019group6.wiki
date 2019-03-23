@@ -85,7 +85,7 @@ funds, bonds, and cryptocurrencies.
 * **1.2.1. Homepage**
     * 1.2.1.1. System shall provide a homepage for each user according to user interests.
     * 1.2.1.2. System shall provide a homepage that enables registered users to see economic events, news and trading commodities that user is interested in.
-    * 1.2.1.3. System shall provide a navigation bar in order to enable users to switch to their profile section, articles section etc.
+    * 1.2.1.3. System shall provide a navigation bar in order to enable users to switch to their profile section, articles section, news section etc.
 * **1.2.2. Events**
     * 1.2.2.1 System shall provide an "Events" section in which there are economic events, articles, news that is fetched from a third-party source.
     * 1.2.2.2. System shall assign different significance levels for economic events.
