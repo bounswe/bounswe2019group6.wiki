@@ -1,3 +1,9 @@
+# Sign Up / Start Customizing Profile
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram2/sign_up.png)
+# Forgot / Reset Password
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram2/forgot_pw.png)
 # Follow User
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/sequence_diagram2/follow_request.png)
