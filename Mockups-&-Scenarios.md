@@ -8,7 +8,7 @@
 
 ![Login Page](https://user-images.githubusercontent.com/15183812/54144099-15718b00-443c-11e9-9ea2-99e888351053.png)
 
-* She opens her profile to review her portfolio and profits/losses from the last investment she made; buying American Dollars and Bitcoin. **CHANGE REQUIRED (Profit/Loss olsa ozellikle cok hos olur)**
+* She opens her profile to review her portfolio and profits/losses from the last investment she made; buying American Dollars and Bitcoin. **CHANGE REQUIRED**
 
 ![Profile Page](https://user-images.githubusercontent.com/15183812/53945615-0b195f00-40d3-11e9-98ca-9740c78e7222.png)
 
