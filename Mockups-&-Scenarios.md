@@ -52,21 +52,22 @@
 
 ![Login Page](https://user-images.githubusercontent.com/15183812/54144099-15718b00-443c-11e9-9ea2-99e888351053.png)
 
-* She opens her profile to review her portfolio and profits/losses from the last investment she made; buying American Dollars and Bitcoin. **CHANGE REQUIRED**
+* She opens her profile to review her portfolio and profits/losses from the last investment she made; buying American Dollars and Bitcoin. 
 
-![Profile Page](https://user-images.githubusercontent.com/15183812/53945615-0b195f00-40d3-11e9-98ca-9740c78e7222.png)
+![Profile Page](https://user-images.githubusercontent.com/15183812/55229189-55eb4a00-522d-11e9-8c5a-82a3bf345bcf.png)
 
 * She sees a new follow request from Effie Dillon, someone she doesn't know. And she declines the request. **CHANGE REQUIRED**
 
 * After logging in she sees the explore page where she can make a search. She wants to search for her neighbor Bernie Madoff. As she types "be" she receives several suggestions including her neighbor.
 
-![Explore Page](https://user-images.githubusercontent.com/15183812/53945612-0b195f00-40d3-11e9-9acf-38f5de9cb6fc.png)
+![Explore Page](https://user-images.githubusercontent.com/15183812/55229170-48ce5b00-522d-11e9-9493-217bab0786df.png)
 
-* She taps on his name and goes to his profile which is public. She sees that he has a success rate of %86 for American Dollar and that he bought 200 dollars and he has a huge profit coming from it in his Profit/Loss page. **CHANGE REQUIRED**
+* She taps on his name and goes to his profile which is public. She sees that he has a success rate of %85 for American Dollar in his Profit/Loss page. 
 
-![Bernie's Profile](https://user-images.githubusercontent.com/15183812/53945611-0a80c880-40d3-11e9-927b-f68e266c31fc.png)
+![Bernie's Profile](https://user-images.githubusercontent.com/15183812/55229153-3bb16c00-522d-11e9-81b6-85dcb34ca0d8.png)
 
-* Then she goes to the My Investments page. Sees her old investments. She intends to make a new buy order. **CHANGE REQUIRED**
-
-* And she makes a buy order for a 1000 dollars. **CHANGE REQUIRED**
+* Then she goes to the Investments page. She intends to make a new buy order. 
+![Markets_Table_Page](https://user-images.githubusercontent.com/15183812/55229176-4e2ba580-522d-11e9-89f3-f924db68f474.png)
+* And she makes a buy order for a 1000 dollars.
+![Transaction_popup](https://user-images.githubusercontent.com/15183812/55229195-5aaffe00-522d-11e9-807f-c0a68a08ad2e.png)
 
