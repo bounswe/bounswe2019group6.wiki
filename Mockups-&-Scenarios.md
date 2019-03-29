@@ -54,7 +54,7 @@
 
 * She opens her profile to review her portfolio and profits/losses from the last investment she made; buying American Dollars and Bitcoin. 
 
-![Profile Page](https://user-images.githubusercontent.com/15183812/55229189-55eb4a00-522d-11e9-8c5a-82a3bf345bcf.png)
+![Profile_Page](https://user-images.githubusercontent.com/15183812/55229990-8c29c900-522f-11e9-845c-073eca763f0c.png)
 
 * She sees a new follow request from Effie Dillon, someone she doesn't know. And she declines the request. **CHANGE REQUIRED**
 
