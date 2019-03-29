@@ -69,5 +69,5 @@
 * Then she goes to the Investments page. She intends to make a new buy order. 
 ![Markets_Table_Page](https://user-images.githubusercontent.com/15183812/55229176-4e2ba580-522d-11e9-89f3-f924db68f474.png)
 * And she makes a buy order for a 1000 dollars.
-![Transaction_popup](https://user-images.githubusercontent.com/15183812/55229195-5aaffe00-522d-11e9-807f-c0a68a08ad2e.png)
+![Transaction_popup](https://user-images.githubusercontent.com/15183812/55229640-a31beb80-522e-11e9-9b9f-f4e2e465b4e9.png)
 
