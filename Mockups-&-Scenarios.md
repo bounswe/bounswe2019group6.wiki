@@ -56,7 +56,8 @@
 
 ![Profile_Page](https://user-images.githubusercontent.com/15183812/55229990-8c29c900-522f-11e9-845c-073eca763f0c.png)
 
-* She sees a new follow request from Effie Dillon, someone she doesn't know. And she declines the request. **CHANGE REQUIRED**
+* She sees a new follow request from Effie Dillon, someone she doesn't know. And she declines the request. 
+![Notification_Popup](https://user-images.githubusercontent.com/15183812/55231135-c779c700-5232-11e9-9fff-875fb633cb0b.png)
 
 * After logging in she sees the explore page where she can make a search. She wants to search for her neighbor Bernie Madoff. As she types "be" she receives several suggestions including her neighbor.
 
