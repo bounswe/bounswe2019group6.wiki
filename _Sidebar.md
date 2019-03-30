@@ -39,6 +39,8 @@
 2. [Assignment #2](https://github.com/bounswe/bounswe2019group6/blob/master/resources/assignments/CMPE352Spring2019Assignment2.pdf)
 3. [Assignment #3](https://github.com/bounswe/bounswe2019group6/blob/master/resources/assignments/CMPE352Spring2019Assignment3.pdf)
 4. [Assignment #4](https://github.com/bounswe/bounswe2019group6/blob/master/resources/assignments/CMPE352Spring2019Assignment4.pdf)
+5. [Assignment #5]
+(https://github.com/bounswe/bounswe2019group6/blob/master/resources/assignments/CMPE352Spring2019Assignment5.pdf)
 
 ### 📈  Templates
 
