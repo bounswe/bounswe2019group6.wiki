@@ -48,27 +48,27 @@
 
 ## Flow
 
-* She runs the app logs in entering her username and password.
+* She runs the app logs in entering her username and password.    
 
-![Login Page](https://user-images.githubusercontent.com/15183812/54144099-15718b00-443c-11e9-9ea2-99e888351053.png)
+![Login Page](https://user-images.githubusercontent.com/44522401/55274884-a7a7d900-52ee-11e9-8aef-152ce73eabd9.png)
 
-* She opens her profile to review her portfolio and profits/losses from the last investment she made; buying American Dollars and Bitcoin. 
+* She opens her profile to review her portfolio and profits/losses from the last investment she made; buying American Dollars and Bitcoin.     
 
 ![Profile_Page](https://user-images.githubusercontent.com/15183812/55229990-8c29c900-522f-11e9-845c-073eca763f0c.png)
 
-* She sees a new follow request from Effie Dillon, someone she doesn't know. And she declines the request. 
+* She sees a new follow request from Effie Dillon, someone she doesn't know. And she declines the request.     
 ![Notification_Popup](https://user-images.githubusercontent.com/15183812/55231135-c779c700-5232-11e9-9fff-875fb633cb0b.png)
 
-* After logging in she sees the explore page where she can make a search. She wants to search for her neighbor Bernie Madoff. As she types "be" she receives several suggestions including her neighbor.
+* After logging in she sees the explore page where she can make a search. She wants to search for her neighbor Bernie Madoff. As she types "be" she receives several suggestions including her neighbor.     
 
 ![Explore Page](https://user-images.githubusercontent.com/15183812/55229170-48ce5b00-522d-11e9-9493-217bab0786df.png)
 
-* She taps on his name and goes to his profile which is public. She sees that he has a success rate of %85 for American Dollar in his Profit/Loss page. 
+* She taps on his name and goes to his profile which is public. She sees that he has a success rate of %85 for American Dollar in his Profit/Loss page.     
 
 ![Bernie's Profile](https://user-images.githubusercontent.com/15183812/55229153-3bb16c00-522d-11e9-81b6-85dcb34ca0d8.png)
 
-* Then she goes to the Investments page. She intends to make a new buy order. 
+* Then she goes to the Investments page. She intends to make a new buy order.     
 ![Markets_Table_Page](https://user-images.githubusercontent.com/15183812/55229176-4e2ba580-522d-11e9-89f3-f924db68f474.png)
-* And she makes a buy order for a 1000 dollars.
+* And she makes a buy order for a 1000 dollars.    
 ![Transaction_popup](https://user-images.githubusercontent.com/15183812/55229640-a31beb80-522e-11e9-9b9f-f4e2e465b4e9.png)
 
