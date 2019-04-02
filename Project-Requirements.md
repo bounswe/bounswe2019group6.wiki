@@ -96,7 +96,7 @@ funds, bonds, and cryptocurrencies.
     * 1.2.3.2. System shall support different type of searching criteria.
     * 1.2.3.3. System shall support semantic search based on the context of information.
     * 1.2.3.4. System shall support location-based search (be able to filter users based on city or district).
-    * 1.2.3.5. System shall support filtering events depend on their significance.
+    * 1.2.3.5. System shall support filtering events depending on their significance.
 * **1.2.4. Notification & Recommendation**
     * 1.2.4.1. System shall notify users in accordance with their alerts
     * 1.2.4.2. System shall recommend articles, trading equipment, commodities for the users based on their history in the system.
