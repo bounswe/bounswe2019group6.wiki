@@ -35,27 +35,27 @@ funds, bonds, and cryptocurrencies.
     * 1.1.2.4. Already signed users should be able to sign in via Google account.
     * 1.1.2.5. User shall validate account via e-mail.
     * 1.1.2.6. The users who want to be trader user shall provide their IBAN number.
-    * 1.1.2.7. Users shall be able to reset his/her password if he/she forget password by clicking "Forgot your password?" button. 
+    * 1.1.2.7. Users shall be able to reset his/her password if he/she forgets password by clicking "Forgot your password?" button. 
 * **1.1.3. User Follow System**
     * 1.1.3.1. User shall be able to follow other users directly if the user's profile is public.
-    * 1.1.3.2. User shall be able to send follow request to users that have private profile, and shall wait to request to be accepted.
+    * 1.1.3.2. User shall be able to send follow requests to users that have a private profile, and shall wait requests to be accepted.
     * 1.1.3.3. User shall be able to accept or reject the following requests.
-    * 1.1.3.4. User shall be able to follow trading equipment.
-    * 1.1.3.5. User shall be able to set alerts for certain levels of trading equipment
+    * 1.1.3.4. User shall be able to follow trading equipments.
+    * 1.1.3.5. User shall be able to set alerts for certain levels of trading equipments.
 * **1.1.4. Portfolio System**
     * 1.1.4.1. Users shall have at least one portfolio.
-    * 1.1.4.2. Users shall be able to create/delete his/her portfolios.
-    * 1.1.4.3. Users shall be able to change the name of his/her portfolios.
-    * 1.1.4.4. Users shall be able to add/delete new trading equipment to his/her portfolio.
+    * 1.1.4.2. Users shall be able to create/delete their portfolios.
+    * 1.1.4.3. Users shall be able to change the name of their portfolios.
+    * 1.1.4.4. Users shall be able to add/delete new trading equipment to their portfolio.
 * **1.1.5. Trading Equipment System**
     * 1.1.5.1. Users shall be able to read/rate other users' articles, comments about trading equipment.
-    * 1.1.5.2. Users shall be able to write new articles and comments, to make a prediction about any trading equipment, and to view daily prediction rate of trading equipments.
-    * 1.1.5.3. Users shall be able to edit/delete his/her articles comments.
-    * 1.1.5.4. Trader users shall be able to trade trading equipment.
+    * 1.1.5.2. Users shall be able to write new articles and comments, make a prediction about any trading equipment, and view daily prediction rates of trading equipments.
+    * 1.1.5.3. Users shall be able to edit/delete their article comments.
+    * 1.1.5.4. Trader users shall be able to trade trading equipments.
     * 1.1.5.5. Trader users shall be able to set stop/loss limits.
 * **1.1.6. Profile Page**
     * 1.1.6.1. Users shall be able to make their profile public or private.
-    * 1.1.6.2. Users shall be able to see their own portfolios in their profile page.
+    * 1.1.6.2. Users shall be able to see their own portfolios in their own profile page.
     * 1.1.6.3. Users shall be able to edit their own bio in profile page.
     * 1.1.6.4. Users shall be able to reach their own followers and following list and their old articles/comments.
     * 1.1.6.5. Users shall be able to see their own prediction success rate.
