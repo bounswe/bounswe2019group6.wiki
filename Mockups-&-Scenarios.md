@@ -6,7 +6,7 @@
 
 * Already signed in user logins the system.   
 
-![WelcomePage](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/mockup_story2/sign_in.png)
+![WelcomePage](https://user-images.githubusercontent.com/44522401/55404366-6dde0900-5560-11e9-9a2f-07c5f98293c7.png)
 * After he logs in, the system directs him to his profile page and he goes crazy about 10K+ followers.   
  
 ![ProfilePage](https://raw.githubusercontent.com/bounswe/bounswe2019group6/master/resources/media/mockup_story2/profile.png)
