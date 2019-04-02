@@ -27,7 +27,7 @@ funds, bonds, and cryptocurrencies.
 
 * **1.1.1. Guests**
     * 1.1.1.1. Guests shall be able to only view the price of trading equipment.
-    * 1.1.1.2. Guests shall be able to browse economic articles, trading equipments and read comments about them.
+    * 1.1.1.2. Guests shall be able to browse economic articles, trading equipment and read comments about them.
 * **1.1.2. Login & Registration**
     * 1.1.2.1. Users shall be able to create an account by providing their username, e-mail, password and location using Google Maps.
     * 1.1.2.2. Registered users shall be able to login to the application by providing their username or email and password.
@@ -40,8 +40,8 @@ funds, bonds, and cryptocurrencies.
     * 1.1.3.1. User shall be able to follow other users directly if the user's profile is public.
     * 1.1.3.2. User shall be able to send follow requests to users that have a private profile, and shall wait requests to be accepted.
     * 1.1.3.3. User shall be able to accept or reject the following requests.
-    * 1.1.3.4. User shall be able to follow trading equipments.
-    * 1.1.3.5. User shall be able to set alerts for certain levels of trading equipments.
+    * 1.1.3.4. User shall be able to follow trading equipment.
+    * 1.1.3.5. User shall be able to set alerts for certain levels of trading equipment.
 * **1.1.4. Portfolio System**
     * 1.1.4.1. Users shall have at least one portfolio.
     * 1.1.4.2. Users shall be able to create/delete their portfolios.
@@ -51,7 +51,7 @@ funds, bonds, and cryptocurrencies.
     * 1.1.5.1. Users shall be able to read/rate other users' articles, comments about trading equipment.
     * 1.1.5.2. Users shall be able to write new articles and comments, make a prediction about any trading equipment, and view daily prediction rates of trading equipments.
     * 1.1.5.3. Users shall be able to edit/delete their article comments.
-    * 1.1.5.4. Trader users shall be able to trade trading equipments.
+    * 1.1.5.4. Trader users shall be able to trade trading equipment.
     * 1.1.5.5. Trader users shall be able to set stop/loss limits.
 * **1.1.6. Profile Page**
     * 1.1.6.1. Users shall be able to make their profile public or private.
