@@ -29,7 +29,7 @@ funds, bonds, and cryptocurrencies.
     * 1.1.1.1. Guests shall be able to only view the price of trading equipment.
     * 1.1.1.2. Guests shall be able to browse economical articles, trading equipment and read comments about them.
 * **1.1.2. Login & Registration**
-    * 1.1.2.1. Users shall be able to create an account by providing his/her username, e-mail, password and location using Google Maps.
+    * 1.1.2.1. Users shall be able to create an account by providing their username, e-mail, password and location using Google Maps.
     * 1.1.2.2. Registered users shall be able to login to the application by providing his/her username or email and password.
     * 1.1.2.3. Users should be able to sign up via Google account.
     * 1.1.2.4. Already signed users should be able to sign in via Google account.
