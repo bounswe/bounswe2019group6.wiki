@@ -1,1 +1,1 @@
-![](https://github.com/bounswe/bounswe2019group6/blob/master/resources/media/ProjectPlan/ProjectPlan_Group6.png)
+![](https://github.com/bounswe/bounswe2019group6/blob/master/resources/media/ProjectPlan/ProjectPlan.PNG)
