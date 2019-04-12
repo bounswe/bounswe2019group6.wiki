@@ -43,7 +43,7 @@
 4. [Assignment #4](https://github.com/bounswe/bounswe2019group6/blob/master/resources/assignments/CMPE352Spring2019Assignment4.pdf)
 5. [Assignment #5](https://github.com/bounswe/bounswe2019group6/blob/master/resources/assignments/CMPE352Spring2019Assignment5.pdf)
 6. [Assignment #6](https://github.com/bounswe/bounswe2019group6/blob/master/resources/assignments/CMPE352Spring2019Assignment6.pdf)
-7. [Assignment #7](https://github.com/bounswe/bounswe2019group6/blob/master/resources/assignments/Assignment7)
+7. [Assignment #7](https://github.com/bounswe/bounswe2019group6/blob/master/resources/assignments/CMPE352Spring2019Assignment7.pdf)
 
 
 
