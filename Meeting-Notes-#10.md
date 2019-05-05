@@ -53,3 +53,5 @@
 | 10     | Fatih Mustafa Kurt | Deploy our site into Amazon's servers. | 05.05.2019 - 23:59 |
 | 11    | Eray Sezgin | Make reviews of made assignments. | 05.05.2019 - 23:59 |
 | 12    | Furkan Nane | Make reviews of made assignments. | 05.05.2019 - 23:59 |
+| 12    | Burak Yüksel | Make reviews of made assignments. | 05.05.2019 - 23:59 |
+| 12    | Burak Yüksel | Write unit tests. | 05.05.2019 - 23:59 |
