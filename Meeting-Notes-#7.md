@@ -1,6 +1,6 @@
 ## Meeting Notes #7
 
-**Date:** 23.03.2019
+**Date:** 27.03.2019
 
 **Place:** Ali Vahit Sahiner Seminer Room
 
