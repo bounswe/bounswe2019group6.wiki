@@ -1,5 +1,9 @@
+# Documentation
+Practice app consists of five different APIs which will be helpful for our main project. There exists a backend application and a frontend application.
 
-### Base URL = `http://54.89.235.179/`
+### Base URL for Backend = `http://54.89.235.179/`
+
+### Base URL for Frontend = `http://ec2-54-89-235-179.compute-1.amazonaws.com/`
 ---
 
 <!--------               EVENTS API STARTS               --------->
