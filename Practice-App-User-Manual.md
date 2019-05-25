@@ -8,7 +8,7 @@ This page consists manual of how to run application on your local computer.
 2. Create a file named `.env`. Copy the content from .env.example into new created file. Replace the necessary fields inside the `.env` file with your credentials.
 3. Let the application run in the background `python manage.py runserver`.
 
-### Frontend
+### Frontend (practice-app/src/djangotut-ui/)
 
 1. Install the node modules by typing `npm install`.
 2. Let the application run and serve files `npm run start`.
