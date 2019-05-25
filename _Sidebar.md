@@ -24,6 +24,12 @@
 * [Customer Q/A](https://github.com/bounswe/bounswe2019group6/wiki/Customer-Questions-and-Answers)
 * [Project Plan](https://github.com/bounswe/bounswe2019group6/wiki/Project-Plan)
 
+### Practice-App
+* [Description](https://github.com/bounswe/bounswe2019group6/wiki/Practice-App-Description)
+* [System Requirements](https://github.com/bounswe/bounswe2019group6/wiki/Practice-App-System-Requirements)
+* [User Manual](https://github.com/bounswe/bounswe2019group6/wiki/Practice-App-User-Manual)
+* [Documentation](https://github.com/bounswe/bounswe2019group6/wiki/Practice-App-Documentation)
+
 ### 📆 Meeting Notes
 
 1. [Meeting Notes #1](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%231)
