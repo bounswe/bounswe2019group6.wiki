@@ -30,9 +30,8 @@
    * [Burak İkan Yıldız](https://github.com/bounswe/bounswe2019group6/wiki/Burak-%C4%B0kan-Y%C4%B1ld%C4%B1z)
    * [Burak Yüksel](https://github.com/bounswe/bounswe2019group6/wiki/Burak-Y%C3%BCksel)
    * [Fatih Mustafa Kurt](https://github.com/bounswe/bounswe2019group6/wiki/Fatih-Mustafa-Kurt)
-   * [Furkan Nane](https://github.com/bounswe/bounswe2019group6/wiki/Furkan-Nane)
    * [Enes Turan Özcan](https://github.com/bounswe/bounswe2019group6/wiki/Enes-Ozcan)
-   * [Eray Sezgin](https://github.com/bounswe/bounswe2019group6/wiki/Eray-Sezgin)
+   * [Mustafa Alparslan](link-to-input)
    * [Irmak Güzey](https://github.com/bounswe/bounswe2019group6/wiki/Irmak-G%C3%BCzey)
    * [Sadullah Gültekin](https://github.com/bounswe/bounswe2019group6/wiki/Sadullah-G%C3%BCltekin) _(Communicator)_
 
