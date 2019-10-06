@@ -21,7 +21,7 @@
     * [Class Diagram](https://github.com/bounswe/bounswe2019group6/wiki/Class-Diagram)
     * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group6/wiki/Sequence-Diagrams)
 * [Customer Q/A](https://github.com/bounswe/bounswe2019group6/wiki/Customer-Questions-and-Answers)
-* [Project Plan](https://github.com/bounswe/bounswe2019group6/wiki/Project-Plan)
+* [Project Plan 352](https://github.com/bounswe/bounswe2019group6/wiki/Project-Plan)
 
 ### Practice-App
 * [Description](https://github.com/bounswe/bounswe2019group6/wiki/Practice-App-Description)
