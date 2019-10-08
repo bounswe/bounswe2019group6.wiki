@@ -39,15 +39,7 @@
 -------
 | #     | Assignee  | Action   | Deadline  |
 | :---: | :---:    | :---:    | :---:     |
-| 1     | Baris Ege Sevgili | Set up the database and create the authentication end point with the backend team. | 15.10.2019 |
-| 2     | Burak Ikan Yildiz | Set up the database and create  the authentication end point with the backend team. | 15.10.2019 |
-| 3     | Enes Turan Ozcan | Set up the database and create the authentication end point with the backend team. | 15.10.2019 |
-| 4     | Fatih Mustafa Kurt | Finish the interface of the authentication in Android. | 15.10.2019 |
-| 5     | Mustafa Alparslan | Finish the interface of the authentication in Android. | 15.10.2019 |
-| 6     | Baran Deniz Korkmaz | Finish  the interface of the authentication in Android. | 15.10.2019 |
-| 7     | Burak Yuksel | Update the project plan for the next 4 months. | 07.10.2019 |
-| 8     | Sadullah Gultekin | Update the project plan for the next 4 months. | 07.10.2019 |
-| 9     | Irmak Guzey | Update the project plan for the next 4 months. | 07.10.2019 |
-| 10    | Burak Yuksel | Finish the interface of the authentication in web frontend. | 15.10.2019 |
-| 11    | Sadullah Gultekin | Finish the interface of the authentication in wen frontend. | 15.10.2019 |
-| 12    | Irmak Guzey | Finish  the interface of the authentication in web frontend. | 15.10.2019 |
+| 1     | Baris Ege Sevgili, Burak Ikan Yildiz, Enes Turan Ozcan | Set up the database and create the authentication end point with the backend team. | 15.10.2019 |
+| 2     | Fatih Mustafa Kurt, Mustafa Alparslan, Baran Deniz Korkmaz | Finish the interface of the authentication in Android. | 15.10.2019 |
+| 3     | Burak Yuksel, Sadullah Gultekin, Irmak Guzey | Update the project plan for the next 4 months. | 07.10.2019 |
+| 4    | Burak Yuksel, Sadullah Gultekin, Irmak Guzey | Finish the interface of the authentication in web frontend. | 15.10.2019 |
