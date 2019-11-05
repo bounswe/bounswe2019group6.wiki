@@ -44,6 +44,7 @@
 10. [Meeting Notes #10](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2310)
 11. [Meeting Notes #11](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2311)
 12. [Meeting Notes #12](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2312)
+13. [Meeting Notes #13 - Frontend](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2313---Frontend)
 
 ### 📜 Assignments
 
