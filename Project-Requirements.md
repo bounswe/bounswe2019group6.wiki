@@ -14,7 +14,7 @@
 funds, bonds, and cryptocurrencies.
 * **Traders Platform**: Traders platform lets people follow and trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
 * **Trader**: The user who has capabilities of basic user and is capable of trading/investing in any trading equipment. Authentication is required.
-* **User**: A person who is capable of interacting with system via an interface.
+* **User**: A person who is capable of interacting with system via an interface. A user can be basic or trading user
 
 ***
 
@@ -26,7 +26,7 @@ funds, bonds, and cryptocurrencies.
 <strong>1.1 User Requirements</strong></summary>
 
 * **1.1.1. Guests**
-    * 1.1.1.1. Guests shall be able to only view the price of trading equipment.
+    * 1.1.1.1. Guests shall be able to view the price of trading equipment.
     * 1.1.1.2. Guests shall be able to browse economic articles, trading equipment and read comments about them.
 * **1.1.2. Login & Registration**
     * 1.1.2.1. Users shall be able to create an account by providing their username, e-mail, password and location using Google Maps.
@@ -34,19 +34,21 @@ funds, bonds, and cryptocurrencies.
     * 1.1.2.3. Users should be able to sign up via Google account.
     * 1.1.2.4. Already signed users should be able to sign in via Google account.
     * 1.1.2.5. User shall validate account via e-mail.
-    * 1.1.2.6. The users who want to be trader user shall provide their IBAN number.
-    * 1.1.2.7. Users shall be able to reset their passwords if they forget their passwords by clicking "Forgot your password?" button. 
+    * 1.1.2.6. The users who want to be trader user shall provide only their IBAN number to the system.
+    * 1.1.2.7. Users shall be able to reset their passwords if they forget their passwords by clicking "Forgot your password?" button and following the shown instructions afterwards. 
 * **1.1.3. User Follow System**
     * 1.1.3.1. User shall be able to follow other users directly if the user's profile is public.
     * 1.1.3.2. User shall be able to send follow requests to users that have a private profile, and shall wait requests to be accepted.
     * 1.1.3.3. User shall be able to accept or reject the following requests.
     * 1.1.3.4. User shall be able to follow trading equipment.
-    * 1.1.3.5. User shall be able to set alerts for certain levels of trading equipment.
+    * 1.1.3.5. User shall be able to set alerts for certain levels of trading equipment and for the certain ratio changes.
 * **1.1.4. Portfolio System**
     * 1.1.4.1. Users shall have at least one portfolio.
-    * 1.1.4.2. Users shall be able to create/delete their portfolios.
-    * 1.1.4.3. Users shall be able to change the name of their portfolios.
-    * 1.1.4.4. Users shall be able to add/delete new trading equipment to their portfolio.
+    * 1.1.4.2. Users shall be able to create their portfolios.
+    * 1.1.4.3. Users shall be able to delete their portfolios.
+    * 1.1.4.4. Users shall be able to change the name of their portfolios.
+    * 1.1.4.5. Users shall be able to add new trading equipment to their portfolio.
+    * 1.1.4.6. Users shall be able to delete new trading equipment to their portfolio.
 * **1.1.5. Trading Equipment System**
     * 1.1.5.1. Users shall be able to read/rate other users' articles, comments about trading equipment.
     * 1.1.5.2. Users shall be able to write new articles and comments, make a prediction about any trading equipment, and view daily prediction rates of trading equipments.
@@ -84,7 +86,7 @@ funds, bonds, and cryptocurrencies.
 <strong>1.2 System Requirements</strong></summary>
 
 * **1.2.1. Homepage**
-    * 1.2.1.1. System shall provide a homepage for each user according to user interests.
+    * 1.2.1.1. System shall provide a homepage for each registered user according to the user's interests.
     * 1.2.1.2. System shall provide a homepage that enables registered users to see economic events, news and trading commodities that user is interested in.
     * 1.2.1.3. System shall provide a navigation bar in order to enable users to switch to their profile section, articles section, news section etc.
 * **1.2.2. Events**
