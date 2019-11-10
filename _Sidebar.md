@@ -46,6 +46,10 @@
 12. [Meeting Notes #12](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2312)
 13. [Meeting Notes #13 - Frontend](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2313---Frontend)
 
+### Milestones
+
+* [Milestone Report 1](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2313---Frontend)
+
 ### 📜 Assignments
 
 1. [Assignment #1](https://github.com/bounswe/bounswe2019group6/blob/master/resources/assignments/Cmpe352Spring2019Assignment1.pdf)
