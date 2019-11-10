@@ -48,7 +48,7 @@
 
 ### Milestones
 
-* [Milestone Report 1](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2313---Frontend)
+* [Milestone Report 1](https://github.com/bounswe/bounswe2019group6/blob/master/CMPE451_Group6_Milestone1_Report.pdf)
 
 ### 📜 Assignments
 
