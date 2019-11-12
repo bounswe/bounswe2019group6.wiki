@@ -1,5 +1,4 @@
-## Meeting Notes #12 - Frontend
-
+## Meeting Notes #13 - Android
 **Date:** 11.11.2019
 
 **Place:** Online - Over Discord Application
