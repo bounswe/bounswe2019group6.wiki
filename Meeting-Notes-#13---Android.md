@@ -8,7 +8,7 @@
 ----------------
 
 - [x] [Baran Deniz Korkmaz](https://github.com/bounswe/bounswe2019group6/wiki/Baran-Deniz-Korkmaz)
-- [] [Mustafa Alparslan](https://github.com/bounswe/bounswe2019group6/wiki/Mustafa-Alparslan)
+- [ ] [Mustafa Alparslan](https://github.com/bounswe/bounswe2019group6/wiki/Mustafa-Alparslan)
 - [x] [Fatih Mustafa Kurt](https://github.com/bounswe/bounswe2019group6/wiki/Fatih-Mustafa-Kurt)
 
 ### Agenda
