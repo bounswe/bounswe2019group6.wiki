@@ -20,6 +20,7 @@
 * [Meeting Notes #13 - Android](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2313---Android) - 11/10/2019
 * [Meeting Notes #13 - Backend](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2313---Backend) - 12/11/2019
 * [Meeting Notes #14 - Frontend](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2314---Frontend) - 14/11/2019
+* [Meeting Notes #14 - Backend] (https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2314---Backend) - 19/11/2019
 
 ## Resources
 * [Repository Research](https://github.com/bounswe/bounswe2019group6/wiki/Repositories)
