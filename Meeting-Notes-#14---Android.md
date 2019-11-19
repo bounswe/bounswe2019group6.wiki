@@ -30,5 +30,5 @@
 | 2     | | Open an issue about required endpoints for news feature | 18.11.2019 |
 | 3     | Fatih Mustafa Kurt | Implement the trader equipment features | 24.11.2019 |
 | 4     | | Open an issue about required endpoints for trader equipment feature  | 18.11.2019 |
-| 5     | Mustafa Alparslan | Implement the trader portfolio features  | 22.11.2019 |
+| 5     | Mustafa Alparslan | Implement the trader portfolio features  | 24.11.2019 |
 | 6     | | Open an issue about required endpoints for portfolio feature  | 18.11.2019 |
