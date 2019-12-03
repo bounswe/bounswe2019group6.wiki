@@ -50,6 +50,7 @@
 15. [Meeting Notes #14 - Frontend](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2314---Frontend)
 16. [Meeting Notes #14 - Android](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2314---Android)
 17. [Meeting Notes #14 - Backend](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2314---Backend)
+18. [Meeting Notes #15 - Frontend](https://github.com/bounswe/bounswe2019group6/wiki/Meeting-Notes-%2315---Frontend)
 
 ## Milestones
 
